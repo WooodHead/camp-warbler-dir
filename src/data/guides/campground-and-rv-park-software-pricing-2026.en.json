@@ -1,0 +1,556 @@
+{
+  "slug": "campground-and-rv-park-software-pricing-2026",
+  "title": "Campground & RV Park Software Pricing Guide (2026)",
+  "subtitle": "Published 2026 USD rate cards comparing per-booking pass-through fees, monthly minimums, site-count brackets, add-on fees, and quote-only benchmarks across independent campgrounds and RV resorts.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Figures reflect published USD vendor rate sheets verified on 2026-12-25 and may change without notice. This guide is NOT land-use, zoning, or campground permitting legal advice, NOT electrical, septic, or water-utility code certification, NOT fire safety certification, and NOT PCI-DSS compliance sign-off. Verify final pricing, card-processing fees, tax handling, and contract terms directly with each vendor before purchasing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Three Pricing Models Governing Campground Software",
+      "paragraphs": [
+        "Independent campground and RV park owners face three distinct software billing models in 2026: per-booking fees, site-count brackets, and flat monthly tiers. Picking the wrong model for your park size, stay length, and seasonal occupancy curve can easily add $2,500 to $5,000 or more per year to your software bill without improving guest booking conversion.",
+        "Per-booking pricing looks attractive when you open a small park or carry long winter closures because monthly software bills shrink when reservation volume drops. CampLife charges $3.00 per reservation with a $99 monthly minimum, while Firefly Reservations lists a $3.50 per-booking service fee ($4.50 if you bring a custom Stripe account) plus $3.50 per month for long-term stays.",
+        "Site-count pricing behaves in the exact opposite way. ReservationKey publishes step brackets starting at $41 per month for up to 4 units and climbing to $835 per month for up to 500 units, with an optional $29 per month channel manager. OwnerRez prices by property count, starting at $40 per month for 1 unit and reaching $474+ per month at 75+ units. Once monthly reservation turnover crosses a predictable break-even line, fixed unit brackets save substantial cash every summer.",
+        "Finally, a large portion of the campground market stays quote-only. In CampWarbler's verified 2026 catalog of 149 items (30 park-PMS listings, 30 cabins-tours listings, 29 Wi-Fi/utilities listings, 46 POS/guest-ops listings, and 14 clean-SPDX open-source repositories), 95 products require a custom quote and 40 publish verifiable USD rate sheets."
+      ],
+      "bullets": [
+        "Low-volume or seasonal off-peak operators (under roughly 28 bookings/month) pay less on Firefly ($3.50/booking) than CampLife's $99 minimum, while 29+ bookings flip the advantage to CampLife ($3.00/booking).",
+        "CampLife's exact $99 monthly minimum crossover lands at 33 bookings per month ($99 / $3.00 = 33). Every booking from 34 onward adds $3.00 before payment processing.",
+        "On a 100-site family park averaging 250 bookings/month in peak season, Firefly costs $875/month ($3.50) or $1,125/month ($4.50 custom Stripe) and CampLife costs $750/month, versus $192/month base on ReservationKey ($221/month with the $29 channel manager).",
+        "ReservationKey does not charge a per-booking percentage or flat reservation fee in its published unit-count pricing, so short one-night pull-through stays carry no extra software fee penalty.",
+        "Major quote-only platforms such as Campspot, ResNexus, RoverPass, Newbook, and RMS Cloud remain verified live products, so buyers should request written fee breakdowns showing both operator fees and guest-facing checkout surcharges."
+      ]
+    },
+    {
+      "heading": "Published 2026 USD Rate Cards for Core Park & Lodging Platforms",
+      "paragraphs": [
+        "The table below gathers the verbatim 2026 USD rate sheets verified on official vendor pricing pages for the five primary reservation platforms with public numbers, plus core payment and open-source reference points. Notice how dramatically the billing unit shifts: some vendors bill per reservation, some bill per site or property, and one vendor (Smoobu) offers either a flat monthly rate or a lower flat rate combined with a 0.9% booking fee.",
+        "Operators should read two details carefully before comparing headline rates. First, ask whether a per-booking fee can be passed through to the camper at checkout or absorbed into nightly rates. A $3.50 booking surcharge on a $45 overnight tent pad adds 7.8% to the camper's checkout price, which can reduce direct bookings even when your software invoice says zero. Second, separate software fees from card-processing costs such as Authorize.net's $25/month gateway plus 2.9% + $0.30 per transaction (or $0.10 gateway-only).",
+        "Firefly Reservations also breaks out recurring long-term stay charges ($3.50 per month per long-term stay) and optional park add-ons, including Gate access at $25/month and SMS plans at $5, $25, or $40/month plus per-text charges. CampLife publishes a $99/month Standard entry point alongside a $249/month Premium tier. Always factor optional add-ons into the real monthly bill before picking a winner."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing Model",
+          "Published 2026 USD Rate",
+          "Minimum / Key Add-Ons",
+          "Best-Fit Park Profile"
+        ],
+        "rows": [
+          [
+            "Firefly Reservations",
+            "Per booking",
+            "$3.50/booking ($4.50 custom Stripe)",
+            "No monthly min listed; $3.50/mo long-term stays; Gate $25/mo; SMS $5/$25/$40 + per-text",
+            "Small or seasonal parks wanting variable cost with long-term RV options"
+          ],
+          [
+            "CampLife",
+            "Per booking + min",
+            "$3.00/booking",
+            "$99/mo minimum; Standard starts $99/mo; Premium $249/mo",
+            "Active parks with 29+ bookings/mo needing per-reservation billing"
+          ],
+          [
+            "ReservationKey",
+            "Site-count brackets",
+            "4u $41, 10u $49, 20u $65, 30u $79, 40u $92, 70u $149, 100u $192, 200u $356, 300u $515, 500u $835/mo",
+            "Optional channel manager +$29/mo",
+            "Year-round or high-turnover parks avoiding per-booking fees"
+          ],
+          [
+            "OwnerRez",
+            "Property-count brackets",
+            "1u $40, 2u $55, 5u $88, 10u $127, 15u $162, 25u $226, 50u $374, 75+u $474+/mo",
+            "Scales by cabin/lodge property count",
+            "Cabin, glamping, and lodge portfolios syncing OTA channels"
+          ],
+          [
+            "Smoobu",
+            "Flat tier or Flex",
+            "Prepaid $29.94/mo annual ($37.43 mo); Flex $31.02/mo + 0.9%; Teams Pro+ $47.06/$58.82 mo",
+            "Confirm multi-unit eligibility directly with vendor",
+            "Boutique cabin or small lodging sites seeking low entry cost"
+          ],
+          [
+            "Authorize.net (Gateway)",
+            "Flat + card fee",
+            "$25/mo gateway + 2.9% + $0.30/tx",
+            "$0.10 gateway-only option if paired with merchant processor",
+            "Parks comparing gateway fees separate from reservation software"
+          ],
+          [
+            "QloApps (OSS)",
+            "Open source",
+            "$0 software license (OSL-3.0)",
+            "Self-hosting, server upkeep, backups, and security updates billed separately",
+            "Technical operators evaluating self-hosted lodging control"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Monthly Scenarios: 20 Sites to 500 Sites",
+      "paragraphs": [
+        "Headline rates rarely clarify what you actually spend at the end of July versus the end of January. The table below tests eight concrete park profiles using the verbatim 2026 USD numbers in this guide. Every dollar reflects software licensing or booking fees only — card processing, SMS usage, hardware, and tax remittance sit outside these figures.",
+        "Pay close attention to the 75-site row marked with an asterisk (*). ReservationKey's verified rate sheet excerpt jumps from 70 units ($149/month) to 100 units ($192/month); the vendor publishes additional intermediate brackets outside this excerpt, so we conservatively display the 100-unit ceiling ($192/month) rather than guessing an unverified figure. Likewise, OwnerRez publishes 75+ units as $474+/month, which represents a starting floor rather than a fixed ceiling for 100 to 500 sites.",
+        "Notice the dramatic spread between the 100-site peak scenario (250 bookings) and the 100-site winter off-peak scenario (50 bookings). In July, per-booking fees explode to $750 on CampLife and $875 to $1,125 on Firefly, while ReservationKey stays locked at $192 base ($221 with channel manager). In January at 50 bookings, CampLife drops to $150 and Firefly drops to $175 — both beating ReservationKey's base rate — which is why winter volume alone should never dictate your annual software contract."
+      ],
+      "table": {
+        "headers": [
+          "Park Scenario",
+          "Firefly ($3.50/bk)",
+          "Firefly Stripe ($4.50)",
+          "CampLife ($3, $99 min)",
+          "ReservationKey Base*",
+          "RK + $29 Ch. Mgr",
+          "OwnerRez Band",
+          "Scenario Context"
+        ],
+        "rows": [
+          [
+            "20 sites / 33 bk",
+            "$115.50",
+            "$148.50",
+            "$99",
+            "$65 (≤20u)",
+            "$94",
+            "$226 (≤25u)",
+            "Exact CampLife $99 minimum"
+          ],
+          [
+            "40 sites / 100 bk",
+            "$350",
+            "$450",
+            "$300",
+            "$92 (≤40u)",
+            "$121",
+            "$374 (≤50u)",
+            "40-site active lakeside park"
+          ],
+          [
+            "75 sites / 200 bk",
+            "$700",
+            "$900",
+            "$600",
+            "$192 (≤100u*)",
+            "$221",
+            "$474+ (75+u)",
+            "Mid-size independent RV park"
+          ],
+          [
+            "100 sites / 250 bk",
+            "$875",
+            "$1,125",
+            "$750",
+            "$192 (≤100u)",
+            "$221",
+            "$474+ (75+u)",
+            "Peak-season family campground"
+          ],
+          [
+            "100 sites / 50 bk",
+            "$175",
+            "$225",
+            "$150",
+            "$192 (≤100u)",
+            "$221",
+            "$474+ (75+u)",
+            "100-site park winter off-peak"
+          ],
+          [
+            "200 sites / 500 bk",
+            "$1,750",
+            "$2,250",
+            "$1,500",
+            "$356 (≤200u)",
+            "$385",
+            "$474+ (75+u)",
+            "High-turnover RV resort"
+          ],
+          [
+            "300 sites / 800 bk",
+            "$2,800",
+            "$3,600",
+            "$2,400",
+            "$515 (≤300u)",
+            "$544",
+            "$474+ (75+u)",
+            "Multi-section flagship resort"
+          ],
+          [
+            "500 sites / 1,200 bk",
+            "$4,200",
+            "$5,400",
+            "$3,600",
+            "$835 (≤500u)",
+            "$864",
+            "$474+ (75+u)",
+            "Upper published bracket park"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Break-Even Math: Per-Booking Fees vs. Site-Count Brackets",
+      "paragraphs": [
+        "Before signing up for any campground reservation platform, calculate the exact monthly booking count where per-booking pricing crosses fixed site-count pricing. The formula is simple: divide the fixed monthly bracket price by the per-booking fee ($3.50, $4.50, or $3.00). Whenever your monthly reservations exceed that threshold, fixed unit brackets cost less than per-booking fees.",
+        "For CampLife, the $99 monthly minimum produces a flat floor below 33 bookings per month. That means CampLife cannot break even against ReservationKey brackets under $99 — specifically the 4-unit ($41), 10-unit ($49), 20-unit ($65), 30-unit ($79), and 40-unit ($92) tiers — regardless of how few reservations you take. Even at zero bookings in a closed winter month, CampLife's $99 minimum exceeds ReservationKey's 40-unit rate by $7 per month.",
+        "At 100 units ($192/month base on ReservationKey), you only need 54.9 bookings per month on Firefly ($3.50) or 64.0 bookings per month on CampLife ($3.00) for fixed pricing to win. An RV park with 100 sites operating at even 50% occupancy with an average 3-night stay generates roughly 500 bookings per month — nearly eight times the break-even point. Only long-term monthly RV parks with very low turnover (say, 100 monthly tenants renewing inside one reservation) remain consistently below the break-even line, and on Firefly you must still add $3.50/month per long-term stay."
+      ],
+      "table": {
+        "headers": [
+          "ReservationKey Tier",
+          "Base Monthly Fee",
+          "With +$29 Ch. Mgr",
+          "Firefly $3.50 BE",
+          "Firefly $4.50 BE",
+          "CampLife $3.00 BE",
+          "CampLife vs RK+$29"
+        ],
+        "rows": [
+          [
+            "Up to 4 units",
+            "$41/mo",
+            "$70/mo",
+            "11.7 bk",
+            "9.1 bk",
+            "N/A ($99 min)",
+            "N/A ($99 min)"
+          ],
+          [
+            "Up to 10 units",
+            "$49/mo",
+            "$78/mo",
+            "14.0 bk",
+            "10.9 bk",
+            "N/A ($99 min)",
+            "N/A ($99 min)"
+          ],
+          [
+            "Up to 20 units",
+            "$65/mo",
+            "$94/mo",
+            "18.6 bk",
+            "14.4 bk",
+            "N/A ($99 min)",
+            "N/A ($99 min)"
+          ],
+          [
+            "Up to 30 units",
+            "$79/mo",
+            "$108/mo",
+            "22.6 bk",
+            "17.6 bk",
+            "N/A ($99 min)",
+            "36.0 bk"
+          ],
+          [
+            "Up to 40 units",
+            "$92/mo",
+            "$121/mo",
+            "26.3 bk",
+            "20.4 bk",
+            "N/A ($99 min)",
+            "40.3 bk"
+          ],
+          [
+            "Up to 70 units",
+            "$149/mo",
+            "$178/mo",
+            "42.6 bk",
+            "33.1 bk",
+            "49.7 bk",
+            "59.3 bk"
+          ],
+          [
+            "Up to 100 units",
+            "$192/mo",
+            "$221/mo",
+            "54.9 bk",
+            "42.7 bk",
+            "64.0 bk",
+            "73.7 bk"
+          ],
+          [
+            "Up to 200 units",
+            "$356/mo",
+            "$385/mo",
+            "101.7 bk",
+            "79.1 bk",
+            "118.7 bk",
+            "128.3 bk"
+          ],
+          [
+            "Up to 300 units",
+            "$515/mo",
+            "$544/mo",
+            "147.1 bk",
+            "114.4 bk",
+            "171.7 bk",
+            "181.3 bk"
+          ],
+          [
+            "Up to 500 units",
+            "$835/mo",
+            "$864/mo",
+            "238.6 bk",
+            "185.6 bk",
+            "278.3 bk",
+            "288.0 bk"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Full-Year Seasonal Cash Flow: 100-Site Park Example",
+      "paragraphs": [
+        "Many campgrounds operate on a steep seasonal bell curve rather than 12 identical months. To test whether winter savings offset summer spikes, we modeled a realistic 100-site northern family campground over a full 12-month cycle: five peak months at 250 bookings/month (1,250 bookings), three shoulder months at 120 bookings/month (360 bookings), and four quiet off-peak months at 25 bookings/month (100 bookings), totaling 1,710 reservations per year.",
+        "During the four quiet winter months, Firefly ($87.50/month) and CampLife ($99/month minimum) both look far cheaper than ReservationKey's $192/month invoice. Some owners stop the comparison there and feel pleased about saving roughly $372 to $418 over winter. Yet the five peak months overwhelm that winter discount by a massive margin.",
+        "Across all 12 months, Firefly standard totals $5,985.00 per year ($498.75/month average), Firefly with custom Stripe totals $7,695.00 per year, and CampLife totals $5,226.00 per year ($435.50/month average). ReservationKey's 100-unit base bracket totals $2,304.00 per year ($2,652.00 with the $29/month channel manager). Even factoring in the channel manager add-on, ReservationKey saves $2,574.00/year against CampLife and $3,333.00/year against standard Firefly — assuming the operator absorbs the booking fee rather than passing it to guests."
+      ],
+      "table": {
+        "headers": [
+          "Pricing Plan (100 Sites, 1,710 bk/yr)",
+          "Peak Mo (250 bk ×5)",
+          "Shoulder Mo (120 bk ×3)",
+          "Off-Peak Mo (25 bk ×4)",
+          "Annual Total",
+          "Monthly Avg"
+        ],
+        "rows": [
+          [
+            "Firefly Reservations (standard $3.50/bk)",
+            "$875",
+            "$420",
+            "$87.50",
+            "$5,985",
+            "$498.75"
+          ],
+          [
+            "Firefly Reservations (custom Stripe $4.50/bk)",
+            "$1,125",
+            "$540",
+            "$112.50",
+            "$7,695",
+            "$641.25"
+          ],
+          [
+            "CampLife ($3.00/bk, $99/mo minimum)",
+            "$750",
+            "$360",
+            "$99",
+            "$5,226",
+            "$435.50"
+          ],
+          [
+            "ReservationKey (100u base bracket)",
+            "$192",
+            "$192",
+            "$192",
+            "$2,304",
+            "$192"
+          ],
+          [
+            "ReservationKey (100u + $29 channel mgr)",
+            "$221",
+            "$221",
+            "$221",
+            "$2,652",
+            "$221"
+          ],
+          [
+            "OwnerRez (75+ units floor $474+/mo)",
+            "$474+",
+            "$474+",
+            "$474+",
+            "$5,688+",
+            "$474+"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hidden Costs: Long-Term Stays, Gate Controls, SMS & Payment Fees",
+      "paragraphs": [
+        "Base reservation fees rarely tell the whole story for an operating RV park. Several recurring line items stack right on top of the monthly PMS invoice, especially for parks offering extended snowbird stays, keypad entrance gates, automated arrival texts, or camp store retail sales. Modeling these companion tools upfront prevents budget surprises mid-season.",
+        "On Firefly Reservations, watch three add-ons closely. First, long-term stays carry a $3.50 per month charge per stay; a park housing 60 monthly RV residents would pay $210/month solely in long-term stay software fees. Second, Gate integration adds $25/month. Third, SMS messaging starts with base tiers of $5, $25, or $40/month plus per-text charges. Parks sending high volumes of arrival notices, boil-water advisories, or weather alerts can compare standalone SMS tools such as SlickText ($29/mo for 500 SMS up to $169/mo for 5,000 SMS) or SimpleTexting ($33.20/mo billed annually at $398.40/yr for 6,000 credits, 5.5¢ extra).",
+        "Payment processing and park Wi-Fi sit in separate budget buckets but affect guest satisfaction directly. Square POS covers camp stores at $0/location/month (Free), $49 (Plus), or $149 (Premium). Authorize.net lists $25/month plus 2.9% + $0.30 per card transaction (or $0.10 gateway-only). For guest Wi-Fi portals, IronWifi starts at $13/AP/month ($65/month minimum; employee RADIUS from $6.50/user/month), and Spotipo runs $59/location/month (Starter) or $79/location/month (Pro) for paid camper Wi-Fi vouchers."
+      ],
+      "bullets": [
+        "Long-term stay math check: 60 monthly snowbird pads × $3.50/mo on Firefly = $210/mo ($2,520/yr), exceeding ReservationKey's 70-unit flat rate of $149/mo ($1,788/yr).",
+        "Always confirm whether a $3.00–$3.50 booking fee is charged to the park or displayed as a separate guest fee at checkout; high guest-fee friction hurts repeat direct bookings.",
+        "If your park uses a standalone SMS vendor alongside your PMS, test message delivery rules, opt-out handling, and arrival-time triggers before peak holiday weekends.",
+        "For mixed parks combining RV pads with retail firewood, ice, and propane sales, compare Square POS Free ($0/loc) vs. Plus ($49/loc) before paying for an enterprise PMS retail add-on.",
+        "For paid camper Wi-Fi, verify hardware access point counts first: IronWifi hits its $65/mo minimum at 5 APs (5 × $13 = $65), whereas Spotipo bills flat per location ($59 Starter / $79 Pro)."
+      ]
+    },
+    {
+      "heading": "Quote-Only Benchmarks: Campspot, ResNexus, RoverPass, Newbook & RMS Cloud",
+      "paragraphs": [
+        "Five of the most widely recognized campground and RV resort software brands — Campspot, ResNexus, RoverPass, Newbook, and RMS Cloud — do not publish complete public USD rate tables in the 2026 verified dataset. CampWarbler lists all five as verified live quote-only platforms rather than guessing prices or copying stale forum estimates.",
+        "Quote-only does not automatically mean overpriced, nor does it guarantee better ROI. Larger multi-property resorts often favor quote-based vendors for custom onboarding, complex utility-meter exports, dynamic site-lock logic, or marketplace distribution. Smaller parks, however, frequently run into minimum annual contracts, implementation fees, or transaction percentages that stay invisible until a sales call.",
+        "Before signing any quote-only agreement, bring a single standardized RFQ checklist to every vendor demo. Compare every proposal against your known baseline from Firefly, CampLife, ReservationKey, or OwnerRez using the exact same monthly reservation volume and site count. That discipline reveals quickly whether an enterprise feature set earns back its extra monthly cost."
+      ],
+      "table": {
+        "headers": [
+          "Quote-Only Benchmark",
+          "2026 Public Rate Card",
+          "Category Focus",
+          "Questions to Ask During Vendor Demo",
+          "Baseline Public Comparison"
+        ],
+        "rows": [
+          [
+            "Campspot",
+            "Custom quote (no public USD table)",
+            "Park PMS & marketplace",
+            "Exact % fee on marketplace vs. direct web bookings; guest checkout surcharge; lock-site fee share",
+            "Compare vs. Firefly ($3.50/bk) & ReservationKey 100u ($192/mo)"
+          ],
+          [
+            "ResNexus",
+            "Custom quote (no public USD table)",
+            "Park PMS & lodging suite",
+            "Site-count tier step-ups; included vs. add-on SMS/email; contract length and renewal caps",
+            "Compare vs. ReservationKey ($41–$835/mo) & OwnerRez"
+          ],
+          [
+            "RoverPass",
+            "Custom quote (no public USD table)",
+            "RV park & campground PMS",
+            "Per-reservation commission; marketplace listing fees; onboarding & data-migration cost",
+            "Compare vs. CampLife ($3.00/bk, $99 min)"
+          ],
+          [
+            "Newbook",
+            "Custom quote (no public USD table)",
+            "Enterprise park & resort PMS",
+            "Minimum monthly fee; per-module pricing (POS, housekeeping, utility billing); multi-park terms",
+            "Compare vs. ReservationKey 300–500u ($515–$835/mo)"
+          ],
+          [
+            "RMS Cloud",
+            "Custom quote (no public USD table)",
+            "Multi-property park & hospitality",
+            "Per-property base fee; channel-manager fee; API access charges; annual escalation clause",
+            "Compare vs. OwnerRez 75+u ($474+/mo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "When Self-Hosted Open-Source Lodging Tools Fit (and When They Do Not)",
+      "paragraphs": [
+        "CampWarbler's 2026 audit identified 14 active, non-archived open-source repositories with clean SPDX licenses (totaling 135,697 GitHub stars), all modeled at $0 license cost. For traditional lodging and resource scheduling, the standout options include QloApps (Qloapps/QloApps, OSL-3.0, 14,702 stars), EasyAppointments (alextselegidis/easyappointments, GPL-3.0, 4,567 stars), and LibreBooking (LibreBooking/librebooking, GPL-3.0, 873 stars).",
+        "Zero license cost does not mean zero total cost of ownership. A self-hosted system removes the vendor subscription invoice, but your team inherits server hosting, SSL renewals, daily database backups, software patching, card-processor integration, and uptime support during peak check-in Fridays. An operator without dedicated technical help will usually spend far more in lost booking hours than the $49 to $192/month saved versus a commercial park PMS.",
+        "Even more importantly, generic hotel or appointment software lacks RV-specific operational details out of the box — such as pull-through versus back-in length limits, 30-amp vs. 50-amp pedestal filtering, rig slide-out clearances, and long-term utility metering. Use open-source tools like QloApps or LibreBooking for cabin-style inventory, internal equipment scheduling, or companion operations (for instance, DocuSeal for waivers or FreeScout for email tickets), not as an unvetted replacement for mission-critical RV map reservations."
+      ],
+      "bullets": [
+        "Check SPDX license rules before modifying or redistributing: QloApps uses OSL-3.0, while EasyAppointments and LibreBooking use GPL-3.0.",
+        "Budget realistic developer and hosting maintenance time every month so critical booking pages stay online during holiday peaks.",
+        "Keep payment-card handling delegated to a compliant payment processor page rather than storing card numbers on a self-managed server.",
+        "Do not confuse this software review with PCI-DSS sign-off, electrical/septic code approval, or municipal permitting compliance."
+      ]
+    },
+    {
+      "heading": "Practical Procurement Checklist Before You Sign a 2026 Contract",
+      "paragraphs": [
+        "The cheapest headline rate sheet rarely yields the lowest total annual spend. Follow this step-by-step sequence before switching reservation software or renewing an existing agreement so no hidden surcharge slips past your budget.",
+        "Start by pulling your trailing 12 months of reservation counts, average stay length, peak-month bookings, long-term monthly site count, and card-processing volume. Feed those exact numbers into both the per-booking and site-count tables above rather than guessing an average month. Finally, run a sandbox booking as a guest on a phone to see every fee displayed before the Pay button."
+      ],
+      "bullets": [
+        "Step 1 — Separate base PMS fee, per-booking surcharge, guest-facing checkout fee, and card-processing fee onto four distinct lines in your spreadsheet.",
+        "Step 2 — Check your 12-month total including off-peak months, not just January or July in isolation.",
+        "Step 3 — Ask explicitly about long-term monthly stay charges, channel-manager add-ons (such as ReservationKey's +$29/mo), SMS credits, and gate hardware integration (such as Firefly's $25/mo).",
+        "Step 4 — Verify data ownership and CSV export terms before importing customer profiles and future-season reservations.",
+        "Step 5 — Confirm cancellation, renewal-notice window, and price-cap terms on quote-only contracts such as Campspot, ResNexus, RoverPass, Newbook, or RMS Cloud.",
+        "Step 6 — Test mobile self-check-in and site-lock flows on both iOS and Android before peak season bookings open."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what monthly booking count does CampLife beat Firefly Reservations?",
+      "a": "CampLife charges $3.00 per reservation with a $99 monthly minimum, while Firefly charges $3.50 per booking (no monthly minimum listed). Up to 28 bookings per month, Firefly is cheaper ($98.00 vs. $99.00). At 29 bookings, Firefly reaches $101.50 and CampLife stays at $99.00, making CampLife cheaper for every volume from 29 bookings upward. CampLife hits its exact minimum threshold at 33 bookings ($99 / $3.00 = 33)."
+    },
+    {
+      "q": "Why does Firefly Reservations cost $4.50 per booking with custom Stripe?",
+      "a": "Firefly's published 2026 pricing lists a $3.50/booking service fee on its standard setup and $4.50/booking if you connect your own custom Stripe account. Operators comparing payment processors should model that extra $1.00 per booking across annual volume alongside any card-processing rate difference before choosing custom Stripe."
+    },
+    {
+      "q": "Is ReservationKey always cheaper than per-booking software for a 100-site RV park?",
+      "a": "Not in every single month, but usually across a full year. On ReservationKey's 100-unit bracket ($192/mo base, $221/mo with the $29 channel manager), fixed pricing beats Firefly ($3.50/bk) starting around 55 bookings/month and beats CampLife ($3.00/bk) starting at 64 bookings/month. In a very quiet winter month with 25 bookings, Firefly ($87.50) and CampLife ($99) cost less, yet peak summer volume typically pushes fixed pricing far ahead annually."
+    },
+    {
+      "q": "Should campgrounds pass the $3.00 or $3.50 booking fee through to campers?",
+      "a": "It depends on average ticket size and local competition. Passing a $3.50 fee onto a $40 tent night equals an 8.75% checkout jump that can deter price-sensitive campers, whereas on a $350 multi-night RV stay it equals just 1%. Always verify whether guests notice a surprise fee at checkout and test direct conversion rates before switching fee visibility."
+    },
+    {
+      "q": "Does CampWarbler list verified 2026 USD pricing for Campspot, ResNexus, or Newbook?",
+      "a": "No. Campspot, ResNexus, RoverPass, Newbook, and RMS Cloud do not publish complete public USD rate tables verified in CampWarbler's 2026 snapshot, so all five are classified as quote-only benchmarks. Request written quotes detailing monthly minimums, booking percentages, guest fees, and annual renewal limits rather than relying on third-party guesses."
+    },
+    {
+      "q": "How do Firefly's long-term stay fees compare with site-count software?",
+      "a": "Firefly lists $3.50/month for long-term stays. For 20 monthly RV residents that adds $70/month; for 60 residents it adds $210/month; for 100 residents it adds $350/month — which exceeds ReservationKey's entire 100-unit base bracket of $192/month by $158/month. Parks with large snowbird or workforce populations should calculate long-term stay software costs carefully."
+    },
+    {
+      "q": "Are software booking fees the same as credit card processing fees?",
+      "a": "No. Reservation software fees pay for the booking system, calendar, and guest portal. Credit card processing fees — such as Authorize.net's published $25/mo gateway plus 2.9% + $0.30 per transaction (or $0.10 gateway-only) — sit separately on top of your reservation tool unless a vendor explicitly bundles them in writing."
+    },
+    {
+      "q": "Does this pricing guide certify campground permits, utility codes, or PCI-DSS compliance?",
+      "a": "No. This guide is strictly an informational software pricing reference based on published 2026 vendor rate sheets. It does not constitute land-use, zoning, or permitting legal advice, electrical/septic/water-utility code certification, fire safety certification, or PCI-DSS compliance sign-off."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Firefly Reservations — Official Pricing Page",
+      "url": "https://fireflyreservations.com/pricing"
+    },
+    {
+      "label": "CampLife — Official Pricing Page",
+      "url": "https://software.camplife.com/pricing"
+    },
+    {
+      "label": "ReservationKey — Official Pricing Page",
+      "url": "https://www.reservationkey.com/pricing"
+    },
+    {
+      "label": "OwnerRez — Official Pricing Page",
+      "url": "https://www.ownerrez.com/pricing"
+    },
+    {
+      "label": "Smoobu — Official Pricing Page",
+      "url": "https://www.smoobu.com/en/pricing/"
+    },
+    {
+      "label": "Authorize.net — Merchant Gateway Pricing",
+      "url": "https://www.authorize.net/sign-up/pricing.html"
+    },
+    {
+      "label": "SlickText — Official SMS Pricing Page",
+      "url": "https://www.slicktext.com/pricing"
+    },
+    {
+      "label": "SimpleTexting — Official SMS Pricing Page",
+      "url": "https://simpletexting.com/pricing/"
+    },
+    {
+      "label": "IronWifi — Official Guest Wi-Fi Pricing",
+      "url": "https://www.ironwifi.com/pricing/"
+    },
+    {
+      "label": "Spotipo — Official Captive Portal Pricing",
+      "url": "https://www.spotipo.com/pricing-latest"
+    },
+    {
+      "label": "Square POS — Official Point-of-Sale Pricing",
+      "url": "https://squareup.com/us/en/point-of-sale"
+    },
+    {
+      "label": "QloApps/QloApps — GitHub Repository (OSL-3.0)",
+      "url": "https://github.com/Qloapps/QloApps"
+    }
+  ]
+}

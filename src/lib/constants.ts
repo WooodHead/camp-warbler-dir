@@ -1,0 +1,11 @@
+export const PRODUCT_ID = "camp-warbler-dir";
+export const BRAND_NAME = "CampWarbler";
+export const BRAND_MONOGRAM = "CW";
+export const PROD_HOST = "campwarbler.windseed.app";
+export const PROD_ORIGIN = `https://${PROD_HOST}`;
+export const WINDSEED_ORIGIN = "https://windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const PRO_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_SITES = 75;
+export const DEFAULT_BOOKINGS = 200;

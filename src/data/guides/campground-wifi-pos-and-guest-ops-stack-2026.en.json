@@ -1,0 +1,396 @@
+{
+  "slug": "campground-wifi-pos-and-guest-ops-stack-2026",
+  "title": "Park Wi-Fi, Camp Store POS & Guest Ops Stack (2026)",
+  "subtitle": "Companion software cost models across 25-, 75-, and 150-site campgrounds, RV parks, and glamping resorts using verified 2026 USD rate cards.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. NOT land-use, zoning, or campground permitting legal advice, electrical/septic/water-utility code certification, fire safety certification, or PCI-DSS sign-off. Verify current list prices, hardware requirements, tax rules, and compliance duties directly with each vendor and qualified local professionals before buying.",
+  "sections": [
+    {
+      "heading": "Why Companion Software Often Exceeds Your Core Reservation Bill",
+      "paragraphs": [
+        "Most park owners start their annual software budget by pricing a core campground reservation system. In reality, reservations represent only one line in a working park's monthly bill. Campers still expect reliable Wi-Fi logins, a fast camp store register, text alerts before check-in, signed liability waivers, responsive phone coverage, clean accounting books, and predictable seasonal crew schedules.",
+        "CampWarbler tracks 149 verified 1:1 software entries in total: 23 commercial paid tools, 17 freemium tools, 14 open-source projects, and 95 quote-only enterprise systems. Of those, 40 commercial and freemium vendors publish verified 2026 USD pricing tables, and 28 of them cover the companion operations layer modeled in this guide—across camper Wi-Fi, camp store point of sale, payment gateways, accounting, SMS alerts, email marketing, waivers, guest support, phone lines, crew scheduling, internal coordination, automation, websites, and inventory tracking.",
+        "When you add those companion subscriptions together, the bill often surpasses a flat site-tier reservation plan. In our three modeled scenarios below—built on the same park sizes used in CampWarbler's budget calculator (25 sites with 60 bookings/mo, 75 sites with 200 bookings/mo, and 150 sites with 400 bookings/mo)—the companion stack accounts for 67.5% to 82.0% of the combined software bill when paired with ReservationKey, and 43.9% to 57.4% when paired with per-booking platforms like Firefly Reservations or CampLife, before card-processing percentages."
+      ],
+      "bullets": [
+        "25-site Lean Stack (3 staff, 4 Wi-Fi access points, up to 500 SMS/mo): $164.08/mo ($1,968.96/yr annualized at listed monthly equivalents; $6.56/site/mo).",
+        "75-site Standard Stack (8 staff, 8 Wi-Fi access points, 2,000 SMS/mo): $604.99/mo ($7,259.88/yr; $8.07/site/mo).",
+        "150-site Full-Service Stack (18 staff, 16 Wi-Fi access points, 5,000 SMS/mo): $1,620.00/mo ($19,440.00/yr; $10.80/site/mo)."
+      ]
+    },
+    {
+      "heading": "Modeled Companion Stack Totals for 25-, 75-, and 150-Site Parks",
+      "paragraphs": [
+        "The table below builds one realistic, non-redundant bundle for each park size using only published 2026 USD list rates. Hardware (routers, access points, card readers, receipt printers), ISP fiber bills, carrier SMS pass-through surcharges, percentage card-processing fees, and sales tax are excluded so you can compare pure software subscriptions side by side.",
+        "Two minor billing notes matter for exact budgeting. First, Brevo Starter lists at $9/mo monthly or $97/yr ($8.08/mo effective); multiplying $8.08 × 12 yields $96.96, which is 4 cents below the billed $97/yr invoice ($1,969.00/yr total for the 25-site stack). Second, annual-billed tiers such as PandaDoc Starter, Help Scout Standard, Quo (OpenPhone) Starter, Slack Pro, Zapier, Webflow, Framer, and Sortly require upfront yearly commitment to lock in the lower monthly figure shown here."
+      ],
+      "table": {
+        "headers": [
+          "Operations Function",
+          "25-Site Lean Stack (Monthly)",
+          "75-Site Standard Stack (Monthly)",
+          "150-Site Full-Service Stack (Monthly)"
+        ],
+        "rows": [
+          [
+            "Camper Wi-Fi Portal",
+            "Spotipo Starter (1 loc): $59.00",
+            "IronWifi Guest (8 APs × $13): $104.00",
+            "IronWifi Guest (16 APs × $13): $208.00"
+          ],
+          [
+            "Camp Store POS",
+            "Square POS Free (1 loc): $0.00",
+            "Square POS Plus (1 loc): $49.00",
+            "Square POS Premium (1 loc): $149.00"
+          ],
+          [
+            "Online Card Gateway (Base)",
+            "Not added (uses POS): $0.00",
+            "Not added (uses POS): $0.00",
+            "Authorize.net base (excl. %): $25.00"
+          ],
+          [
+            "Accounting",
+            "Xero Early: $27.00",
+            "Xero Growing: $59.00",
+            "Xero Established: $97.00"
+          ],
+          [
+            "SMS Arrival Alerts",
+            "SlickText (500 SMS): $29.00",
+            "SlickText (2,000 SMS): $79.00",
+            "SlickText (5,000 SMS): $169.00"
+          ],
+          [
+            "Email Marketing",
+            "Brevo Starter ($97/yr eff.): $8.08",
+            "Brevo Standard (monthly): $18.00",
+            "Mailchimp Standard: $20.00"
+          ],
+          [
+            "Waivers & Contracts",
+            "Docusign Personal ($132/yr): $11.00",
+            "PandaDoc Starter × 2 (ann.): $38.00",
+            "Docusign Standard × 3 (ann.): $90.00"
+          ],
+          [
+            "Guest Email / Ticketing",
+            "Shared email only: $0.00",
+            "Help Scout Std × 3 (ann.): $75.00",
+            "Zendesk Suite Team × 4 (ann.): $220.00"
+          ],
+          [
+            "Park Phone Lines",
+            "Nextiva Go × 2 users: $20.00",
+            "Quo Starter × 3 (ann.): $45.00",
+            "Dialpad Essentials × 4: $156.00"
+          ],
+          [
+            "Crew Scheduling",
+            "Homebase Free (≤10 staff): $0.00",
+            "When I Work Ess. × 8: $20.00",
+            "Deputy Core × 18: $90.00"
+          ],
+          [
+            "Internal Chat",
+            "Free tier / not added: $0.00",
+            "Slack Pro × 4 (ann.): $29.00",
+            "Slack Pro × 8 (ann.): $58.00"
+          ],
+          [
+            "SOP & Park Wiki",
+            "Free personal / not added: $0.00",
+            "Notion Plus × 3: $30.00",
+            "Notion Business × 4: $80.00"
+          ],
+          [
+            "Ops & Maintenance Boards",
+            "Manual checklists: $0.00",
+            "None added: $0.00",
+            "Airtable Team × 3 + Linear × 3: $90.00"
+          ],
+          [
+            "Workflow Automation",
+            "Free tier (≤100 tasks): $0.00",
+            "Zapier Professional (ann.): $19.99",
+            "Zapier Team (ann.): $69.00"
+          ],
+          [
+            "Park Marketing Website",
+            "Framer Basic (yearly): $10.00",
+            "Webflow Basic (yearly): $15.00",
+            "Webflow CMS (yearly): $25.00"
+          ],
+          [
+            "Supply & Gear Inventory",
+            "Sortly Free (≤100 items): $0.00",
+            "Sortly Advanced (ann.): $24.00",
+            "Sortly Ultra (ann.): $74.00"
+          ],
+          [
+            "Monthly Stack Total",
+            "$164.08 / mo",
+            "$604.99 / mo",
+            "$1,620.00 / mo"
+          ],
+          [
+            "Annualized Total (12 mo)",
+            "$1,968.96 / yr*",
+            "$7,259.88 / yr",
+            "$19,440.00 / yr"
+          ],
+          [
+            "Companion Cost per Site",
+            "$6.56 / site / mo",
+            "$8.07 / site / mo",
+            "$10.80 / site / mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Camper Wi-Fi Portal Pricing: Per-AP Floors vs. Per-Location Flat Plans",
+      "paragraphs": [
+        "Outdoor Wi-Fi behaves differently from hotel Wi-Fi because foliage, metal RV siding, and long pad spacing force parks to add more access points (APs) than total guest count might suggest. That physical layout directly alters which software pricing unit wins.",
+        "IronWifi charges $13/AP/mo for guest Wi-Fi with a $65/mo minimum floor—meaning parks pay $65/mo whether they mount 1, 3, or 5 APs. Spotipo charges by location instead of AP count: Starter is $59/location/mo and Pro is $79/location/mo for paid camper Wi-Fi vouchers. Once your maintenance team installs a sixth AP, IronWifi climbs to $78/mo ($19 above Spotipo Starter). At eight APs, IronWifi costs $104/mo ($25 above Spotipo Pro), and at 16 APs, it reaches $208/mo—nearly triple Spotipo Pro's $79/location/mo flat fee.",
+        "Do not pick solely on AP count, however. IronWifi also lists employee RADIUS authentication starting from $6.50/user/mo, which appeals to parks separating staff devices, security cameras, and office VLANs from public guest traffic. Spotipo specializes in captive-portal monetization and paid camper voucher tiers. Also note that software licensing never certifies electrical grounding, outdoor surge protection, trenching codes, or tower safety; hire licensed low-voltage and electrical contractors for outdoor installs."
+      ],
+      "table": {
+        "headers": [
+          "Outdoor AP Count",
+          "IronWifi Guest ($13/AP, $65 min)",
+          "Spotipo Starter (per loc.)",
+          "Spotipo Pro (per loc.)",
+          "IronWifi vs. Spotipo Pro"
+        ],
+        "rows": [
+          ["1 to 5 APs", "$65.00 / mo", "$59.00 / mo", "$79.00 / mo", "-$14.00 / mo (IronWifi lower)"],
+          ["6 APs", "$78.00 / mo", "$59.00 / mo", "$79.00 / mo", "-$1.00 / mo (virtual tie)"],
+          ["8 APs (75-site model)", "$104.00 / mo", "$59.00 / mo", "$79.00 / mo", "+$25.00 / mo (Spotipo lower)"],
+          ["10 APs", "$130.00 / mo", "$59.00 / mo", "$79.00 / mo", "+$51.00 / mo (Spotipo lower)"],
+          ["12 APs", "$156.00 / mo", "$59.00 / mo", "$79.00 / mo", "+$77.00 / mo (Spotipo lower)"],
+          ["16 APs (150-site model)", "$208.00 / mo", "$59.00 / mo", "$79.00 / mo", "+$129.00 / mo (Spotipo lower)"],
+          ["20 APs", "$260.00 / mo", "$59.00 / mo", "$79.00 / mo", "+$181.00 / mo (Spotipo lower)"]
+        ]
+      }
+    },
+    {
+      "heading": "Camp Store POS, Payment Gateways & Transaction Fee Math",
+      "paragraphs": [
+        "Most parks run two distinct money flows: face-to-face camp store sales (firewood, ice, propane, bait, snacks, souvenirs) and card-not-present online deposits (future reservations, cabin balances, seasonal utility prepayments). Software subscription fees look tiny compared to the percentage spread on those card transactions.",
+        "For the camp store counter, Square POS offers Free at $0/location/mo, Plus at $49/location/mo, and Premium at $149/location/mo. A compact 25-site park selling firewood and ice during weekend check-ins can stay on $0/mo software until staff permissions, inventory workflows, or advanced counter features justify stepping up to $49/mo or $149/mo.",
+        "For parks pairing a separate merchant account with an online reservation gateway, Authorize.net lists a $25/mo base gateway fee plus 2.9% + $0.30 per card transaction (or $0.10 per transaction if used in gateway-only mode alongside an external merchant processor). Notice how fast percentage fees eclipse flat software bills: at $15,000/mo across 120 online card bookings, the all-in Authorize.net fee hits $496.00/mo—already more than double Xero Established ($97/mo) and IronWifi for 16 APs ($208/mo) combined. This reference is not PCI-DSS sign-off; confirm EMV terminal setup, encryption scope, and SAQ obligations with your qualified merchant acquirer."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Online Card Volume",
+          "Avg. Transactions / Mo",
+          "Authorize.net All-In ($25 + 2.9% + $0.30)",
+          "Effective Rate (%)",
+          "Gateway-Only Mode ($25 + $0.10/txn)"
+        ],
+        "rows": [
+          ["$5,000", "40", "$182.00 / mo ($2,184/yr)", "3.64%", "$29.00 / mo (excl. processor %)"],
+          ["$15,000", "120", "$496.00 / mo ($5,952/yr)", "3.31%", "$37.00 / mo (excl. processor %)"],
+          ["$40,000", "300", "$1,275.00 / mo ($15,300/yr)", "3.19%", "$55.00 / mo (excl. processor %)"],
+          ["$75,000", "500", "$2,350.00 / mo ($28,200/yr)", "3.13%", "$75.00 / mo (excl. processor %)"]
+        ]
+      }
+    },
+    {
+      "heading": "Accounting, Guest Messaging, E-Waivers, Support & Phone Rate Cards",
+      "paragraphs": [
+        "Guest communication tools multiply quickly when a park adds RV long-term stays, glamping cabins, kayak rentals, and seasonal events. SMS arrival alerts solve gate-code calls after dark; email marketing fills shoulder-season weekends; e-waivers document guest rules before kayak launches or golf-cart use; shared inboxes and cloud phone systems stop booking voicemails from vanishing during busy Saturday turnovers.",
+        "Pay close attention to the billing unit in each sub-category. SlickText scales cleanly in prepaid monthly tiers—$29 (500 SMS), $49 (1,000), $79 (2,000), $129 (3,500), and $169 (5,000)—while SimpleTexting starts from $33.20/mo billed yearly ($398.40/yr) for 6,000 credits, with extra credits at 5.5c each ($55 per 1,000 extra credits). Confirm whether your carrier traffic requires A2P 10DLC registration fees separately before launch.",
+        "For guest email support, flat workspace pricing beats per-agent pricing remarkably early. Crisp bills $45/mo flat on Mini and $95/mo flat on Essentials regardless of individual logins listed under the workspace plan. Compare that to Help Scout Standard ($25/user/mo annual, $30 monthly) or Zendesk Suite Team ($55/agent/mo annual): at just 2 agents, Help Scout costs $50/mo (above Crisp Mini's $45), and at 4 agents, Help Scout hits $100/mo (above Crisp Essentials' $95) while Zendesk Suite Team reaches $220/mo. Meanwhile, Zendesk Support Team stays at $19/agent/mo annual ($76/mo for 4 agents) if you only need ticket queues without the broader Suite."
+      ],
+      "table": {
+        "headers": [
+          "Category & Vendor",
+          "Entry Tier (USD)",
+          "Mid / Higher Tiers (USD)",
+          "Billing Unit & Key Crossover"
+        ],
+        "rows": [
+          ["Accounting · Xero", "Early $27/mo", "Growing $59; Established $97/mo", "Flat US list after intro promo"],
+          ["SMS · SlickText", "$29/mo (500 SMS)", "$49 (1k); $79 (2k); $129 (3.5k); $169 (5k)", "Monthly SMS volume tier"],
+          ["SMS · SimpleTexting", "$33.20/mo yearly ($398.40/yr)", "6,000 credits incl.; extra 5.5c each", "Annual prepay; $55 per 1k overage"],
+          ["Email · Brevo", "Free; Starter $9/mo ($97/yr)", "Standard $18/mo ($194/yr)", "$8.08/mo eff. on annual Starter"],
+          ["Email · Mailchimp", "Free (250 contacts)", "Essentials $13; Standard $20; Premium $350", "Contact/plan tier; watch list growth"],
+          ["Waivers · Docusign", "Personal $11/mo ($132/yr)", "Standard $30/user; Business Pro $45/user", "Annual rates on Standard/Pro"],
+          ["Waivers · PandaDoc", "Free (5 docs/mo)", "Starter $19/seat ($35 mo); Business $49 ($65 mo)", "High annual discount vs. monthly"],
+          ["Inbox · Help Scout", "Standard $25/user ($30 mo)", "Plus $45/user ($54 mo)", "Beats Crisp Mini only at 1 seat"],
+          ["Inbox · Zendesk", "Support Team $19/agent ann.", "Suite Team $55; Suite Pro $115/agent ann.", "4 seats = $76 Support / $220 Suite"],
+          ["Inbox · Crisp", "Mini $45/mo flat", "Essentials $95/mo flat", "Flat workspace; beats per-seat at 2–4+"],
+          ["Phone · Nextiva", "Go $10/user/mo", "Business $25; CX $75/user/mo", "Lowest published per-line entry"],
+          ["Phone · Quo (OpenPhone)", "Starter $15/user ($19 mo)", "Business $23/user ($33 mo)", "Simple mobile app for park staff"],
+          ["Phone · Dialpad", "Voice Essentials $39/user/mo", "Advanced $59; Contact Center $89/user/mo", "Highest cost; suited for multi-park desks"]
+        ]
+      }
+    },
+    {
+      "heading": "Seasonal Crew Scheduling & Internal Park Operations Tools",
+      "paragraphs": [
+        "Campgrounds are famously lopsided in headcount: a 75-site park might keep 2 year-round owners online in January and jump to 12–18 seasonal housekeepers, groundskeepers, and front-desk clerks in July. Per-seat billing hurts less than many operators fear if you buy inexpensive tools or flat-location tiers, yet forgetting to trim dormant seats after Labor Day wastes hundreds of dollars every winter.",
+        "Crew scheduling illustrates the crossover cleanly. Homebase gives 1 location free for up to 10 staff; Essentials jumps to $30/location/mo flat, and All-in-One lists at $120/location/mo. When I Work bills $2.50/user/mo on Essentials ($5 Pro, $8 Premium), so 10 staff cost $25/mo, 12 staff hit the exact $30/mo tie with Homebase Essentials, and 30 seasonal staff climb to $75/mo—more than double Homebase Essentials' flat $30/location fee. Deputy Core sits at $5/user/mo ($6.50 Ops, $9 Pro), costing $90/mo for 18 staff or $250/mo for 50 staff.",
+        "Internal back-office apps—Slack, Notion, Airtable, Linear, Zapier, Webflow, Framer, and Sortly—rarely need seats for every seasonal mower or cabin cleaner. Grant paid seats strictly to managers, office leads, and maintenance supervisors. A 75-site park with 8 field staff can keep Slack Pro at 4 seats ($29/mo annual), Notion Plus at 3 seats ($30/mo), and Zapier Professional at $19.99/mo rather than paying 8-seat multipliers across every workspace."
+      ],
+      "table": {
+        "headers": [
+          "Tool & Category",
+          "Free / Entry Tier",
+          "Paid Tiers (2026 USD List)",
+          "Seasonal Staffing Note"
+        ],
+        "rows": [
+          ["Homebase (Scheduling)", "Free: 1 loc (≤10 staff)", "Essentials $30/loc; All-in-One $120/loc/mo", "Ties When I Work Ess. at 12 staff"],
+          ["When I Work (Scheduling)", "Essentials $2.50/user/mo", "Pro $5/user; Premium $8/user/mo", "15 staff = $37.50; 30 staff = $75/mo"],
+          ["Deputy (Scheduling)", "Core $5/user/mo", "Ops $6.50/user; Pro $9/user/mo", "18 staff = $90; 50 staff = $250/mo"],
+          ["Slack (Internal Chat)", "Free (90-day history)", "Pro $7.25/user ann. ($8.75 mo); Business+ $15", "Buy seats for leads & desk only"],
+          ["Notion (SOP Docs)", "Free personal", "Plus $10/seat; Business $20/seat/mo", "Share read-only SOP pages widely"],
+          ["Airtable (Ops Tracker)", "Team $20/user/mo ann.", "Business $45/user/mo ann.", "Best for multi-site unit turnovers"],
+          ["Linear (Maintenance Issues)", "Free (2 teams, 250 issues)", "Basic $10/user/mo ann.", "Use free tier until >250 open tickets"],
+          ["Zapier (Automation)", "Free (100 tasks/mo)", "Professional $19.99/mo ann.; Team $69/mo", "Links PMS webhooks to SMS/email"],
+          ["Framer (Marketing Site)", "Free subdomain", "Basic $10/mo yearly; Pro $30/mo yearly", "Lowest published custom-domain site"],
+          ["Webflow (Marketing Site)", "Basic $15/mo yearly", "CMS $25/mo yearly", "CMS tier handles trail/event guides"],
+          ["Sortly (Inventory)", "Free (100 items)", "Advanced $24/mo ann. ($49 mo); Ultra $74 ($149 mo)", "Monthly billing doubles list price"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs. Monthly Billing Spread: When Flexibility Pays Off",
+      "paragraphs": [
+        "Many companion tools advertise steep annual discounts—up to 50% off on Sortly and roughly 46% off on PandaDoc Starter. Yet locking into 12 months makes sense only if you actually need the tool for at least 7 to 10 months of the year. A northern park operating May through September (5 months) can pay less in total cash by purchasing monthly billing on seasonal tools and pausing during winter shutdown.",
+        "Check the break-even rule quickly. On Sortly Advanced ($24/mo annual = $288/yr vs. $49/mo monthly), paying monthly beats annual only if you keep the paid plan active for 5 months or fewer ($245 vs. $288). At 6 active months ($294), annual billing already wins. On PandaDoc Starter (2 seats: $38/mo annual = $456/yr vs. $70/mo monthly), monthly billing wins only at 6 active months or fewer ($420 vs. $456). Use the exact spreads below before signing annual renewals."
+      ],
+      "table": {
+        "headers": [
+          "Vendor & Plan (Qty)",
+          "Annual Eq. / Mo (12-Mo Total)",
+          "Monthly Billing / Mo",
+          "Monthly Premium ($/mo · $/yr)",
+          "Max Active Months Where Monthly Beats Annual"
+        ],
+        "rows": [
+          ["Brevo Starter (1 workspace)", "$8.08/mo ($97/yr billed)", "$9.00/mo", "+$0.92/mo (+$11.00/yr)", "10 months ($90 vs $97)"],
+          ["PandaDoc Starter (2 seats)", "$38.00/mo ($456/yr)", "$70.00/mo", "+$32.00/mo (+$384.00/yr)", "6 months ($420 vs $456)"],
+          ["Help Scout Standard (3 users)", "$75.00/mo ($900/yr)", "$90.00/mo", "+$15.00/mo (+$180.00/yr)", "9 months ($810 vs $900)"],
+          ["Help Scout Plus (3 users)", "$135.00/mo ($1,620/yr)", "$162.00/mo", "+$27.00/mo (+$324.00/yr)", "9 months ($1,458 vs $1,620)"],
+          ["Quo Starter (3 users)", "$45.00/mo ($540/yr)", "$57.00/mo", "+$12.00/mo (+$144.00/yr)", "9 months ($513 vs $540)"],
+          ["Quo Business (3 users)", "$69.00/mo ($828/yr)", "$99.00/mo", "+$30.00/mo (+$360.00/yr)", "8 months ($792 vs $828)"],
+          ["Slack Pro (4 users)", "$29.00/mo ($348/yr)", "$35.00/mo", "+$6.00/mo (+$72.00/yr)", "9 months ($315 vs $348)"],
+          ["Sortly Advanced (1 account)", "$24.00/mo ($288/yr)", "$49.00/mo", "+$25.00/mo (+$300.00/yr)", "5 months ($245 vs $288)"],
+          ["Sortly Ultra (1 account)", "$74.00/mo ($888/yr)", "$149.00/mo", "+$75.00/mo (+$900.00/yr)", "5 months ($745 vs $888)"]
+        ]
+      }
+    },
+    {
+      "heading": "Combined Budget Reality: Core Park PMS Plus Companion Stack",
+      "paragraphs": [
+        "Owners rarely evaluate Wi-Fi or help desks in isolation; the board or lender cares about total monthly software outlay. Below we pair each modeled companion stack with three published campground PMS benchmarks from CampWarbler's verified rate cards: ReservationKey (30u $79, 100u $192, 200u $356/mo), CampLife ($3.00/booking, $99/mo minimum), and Firefly Reservations ($3.50/booking standard rate, $0 minimum; optional Gate $25/mo and SMS add-ons excluded here to avoid double-counting SlickText).",
+        "Notice a striking pattern: the flatter your core reservation fee, the larger share your companion stack consumes. On a 150-site park booking 400 reservations/mo, adding ReservationKey's 200-unit bracket ($356/mo) puts total software at $1,976.00/mo—meaning 82.0% comes from Wi-Fi, POS, SMS, waivers, support, phone, accounting, and crew software. On Firefly ($1,400/mo at 400 bookings), the exact same companion stack lifts the monthly bill to $3,020.00/mo, though parks often pass part or all of per-booking service fees to campers at checkout. Always model both operator-absorbed cost and guest-visible fee resistance, and note that quote-only PMS vendors such as Campspot, ResNexus, RoverPass, Newbook, and RMS Cloud bundle some of these modules differently behind custom sales quotes."
+      ],
+      "table": {
+        "headers": [
+          "Park Benchmark (Sites · Bookings/Mo)",
+          "Companion Stack Only",
+          "With ReservationKey Tier",
+          "With CampLife ($3/bk, $99 min)",
+          "With Firefly ($3.50/bk)"
+        ],
+        "rows": [
+          [
+            "25 sites · 60 bk/mo",
+            "$164.08 / mo",
+            "$243.08 / mo (30u $79; stack = 67.5%)",
+            "$344.08 / mo (PMS $180; stack = 47.7%)",
+            "$374.08 / mo (PMS $210; stack = 43.9%)"
+          ],
+          [
+            "75 sites · 200 bk/mo",
+            "$604.99 / mo",
+            "$796.99 / mo (100u $192; stack = 75.9%)",
+            "$1,204.99 / mo (PMS $600; stack = 50.2%)",
+            "$1,304.99 / mo (PMS $700; stack = 46.4%)"
+          ],
+          [
+            "150 sites · 400 bk/mo",
+            "$1,620.00 / mo",
+            "$1,976.00 / mo (200u $356; stack = 82.0%)",
+            "$2,820.00 / mo (PMS $1,200; stack = 57.4%)",
+            "$3,020.00 / mo (PMS $1,400; stack = 53.6%)"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does this modeled stack include hardware, internet fiber, or card-processing percentages?",
+      "a": "No. The three stack totals ($164.08, $604.99, and $1,620.00/mo) cover published software subscription list prices only. Outdoor Wi-Fi access points, switches, cabling, trenching, ISP fiber plans, Square hardware readers, sales tax, SMS carrier registration surcharges, and percentage card fees (such as Authorize.net's 2.9% + $0.30) must be budgeted separately."
+    },
+    {
+      "q": "When is Spotipo cheaper than IronWifi for camper Wi-Fi?",
+      "a": "IronWifi charges $13/AP/mo with a $65/mo minimum (covering up to 5 APs). Spotipo charges $59/location/mo on Starter and $79/location/mo on Pro regardless of AP count. For 1–5 APs, Spotipo Starter saves $6/mo over IronWifi. At 6 APs, IronWifi hits $78/mo (nearly matching Spotipo Pro's $79). At 8 APs or more ($104+/mo on IronWifi), Spotipo saves $25 to $181+/mo on software—though IronWifi offers employee RADIUS from $6.50/user/mo."
+    },
+    {
+      "q": "Should a 25-site campground buy a dedicated ticketing tool like Zendesk or Help Scout?",
+      "a": "Usually not in year one. Most 25-site operators handle guest inquiries through a single shared email and a low-cost phone line such as Nextiva Go ($10/user/mo). Once two or more staff answer guest emails and repeat check-in questions pile up, Crisp Mini ($45/mo flat workspace) undercuts two seats of Help Scout Standard ($50/mo annual) and four seats of Zendesk Support Team ($76/mo annual)."
+    },
+    {
+      "q": "Why not just use Firefly's built-in SMS add-on instead of SlickText or SimpleTexting?",
+      "a": "Firefly Reservations lists optional SMS add-ons at $5/$25/$40/mo plus per-text charges, which is convenient for pure reservation alerts inside one dashboard. Standalone platforms like SlickText ($29–$169/mo) or SimpleTexting (from $33.20/mo yearly for 6,000 credits) become worthwhile when you also run promotional campaigns, waitlist blasts, camp store specials, or weather advisories separate from reservation records."
+    },
+    {
+      "q": "Can Homebase really stay free for a small campground?",
+      "a": "Yes—Homebase's published pricing lists a Free tier for 1 location with up to 10 staff. Once a park crosses 10 staff (including part-time summer hires), Essentials moves to $30/location/mo flat. By comparison, When I Work Essentials ($2.50/user/mo) equals $30/mo at 12 staff and climbs above Homebase from 13 staff upward."
+    },
+    {
+      "q": "Why does Authorize.net's $25/mo gateway fee look misleadingly small?",
+      "a": "Because $25/mo covers only the base gateway subscription. At $15,000/mo in online bookings across 120 transactions, adding 2.9% + $0.30/txn drives the total to $496/mo (3.31% effective). Even at $40,000/mo (300 transactions), the bill reaches $1,275/mo (3.19% effective). Always model transaction percentages alongside flat SaaS subscriptions."
+    },
+    {
+      "q": "Is annual billing always smarter than monthly billing for seasonal parks?",
+      "a": "No. While Sortly Advanced saves 51% per month on annual billing ($24 vs. $49/mo) and PandaDoc Starter saves 46% ($19 vs. $35/seat/mo), a seasonal park open only 5 months pays less total cash on monthly billing for Sortly ($245 vs. $288/yr). Use annual billing for year-round essentials (accounting, website, phone number) and test monthly billing on tools you pause off-season."
+    },
+    {
+      "q": "Do any of these tools certify my park's electrical safety, zoning permits, or PCI-DSS compliance?",
+      "a": "No. Software pricing guides and vendor SaaS plans are purely operational references. They never constitute land-use, zoning, or campground permitting legal advice, electrical/septic/water-utility code certification, fire safety certification, or PCI-DSS sign-off. Engage licensed contractors, attorneys, and qualified security assessors for compliance sign-offs."
+    }
+  ],
+  "sources": [
+    { "label": "CampWarbler Directory (DIR-89)", "url": "https://campwarbler.windseed.app" },
+    { "label": "IronWifi Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "Square Point of Sale Pricing", "url": "https://squareup.com/us/en/point-of-sale" },
+    { "label": "Authorize.net Pricing", "url": "https://www.authorize.net/sign-up/pricing.html" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "SlickText Pricing", "url": "https://www.slicktext.com/pricing" },
+    { "label": "SimpleTexting Pricing", "url": "https://simpletexting.com/pricing/" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Mailchimp Marketing Pricing", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "Docusign Products & Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "PandaDoc Pricing", "url": "https://www.pandadoc.com/pricing/" },
+    { "label": "Help Scout Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Zendesk Pricing", "url": "https://www.zendesk.com/pricing/" },
+    { "label": "Crisp Pricing", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "Quo (OpenPhone) Pricing", "url": "https://www.quo.com/pricing" },
+    { "label": "Nextiva Pricing", "url": "https://www.nextiva.com/nextiva-pricing" },
+    { "label": "Dialpad Pricing", "url": "https://www.dialpad.com/pricing/" },
+    { "label": "Deputy Pricing", "url": "https://www.deputy.com/pricing" },
+    { "label": "Homebase Pricing", "url": "https://www.joinhomebase.com/pricing" },
+    { "label": "When I Work Pricing", "url": "https://wheniwork.com/pricing" },
+    { "label": "Slack Pricing", "url": "https://slack.com/pricing" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Airtable Pricing", "url": "https://www.airtable.com/pricing" },
+    { "label": "Linear Pricing", "url": "https://linear.app/pricing" },
+    { "label": "Zapier Pricing", "url": "https://zapier.com/pricing" },
+    { "label": "Webflow Pricing", "url": "https://webflow.com/pricing" },
+    { "label": "Framer Pricing", "url": "https://www.framer.com/pricing" },
+    { "label": "Sortly Pricing", "url": "https://www.sortly.com/pricing/" },
+    { "label": "Firefly Reservations Pricing", "url": "https://fireflyreservations.com/pricing" },
+    { "label": "CampLife Pricing", "url": "https://software.camplife.com/pricing" },
+    { "label": "ReservationKey Pricing", "url": "https://www.reservationkey.com/pricing" }
+  ]
+}

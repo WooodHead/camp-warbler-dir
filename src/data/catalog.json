@@ -1,0 +1,2233 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "campspot",
+      "name": "Campspot",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Campspot: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://software.campspot.com",
+      "pricingUrl": "https://software.campspot.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "firefly",
+      "name": "Firefly Reservations",
+      "cat": "park-pms",
+      "model": "commercial",
+      "desc": "Firefly Reservations: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://fireflyreservations.com",
+      "pricingUrl": "https://fireflyreservations.com/pricing",
+      "rate": {
+        "unit": "per_booking",
+        "planName": "$3.50/booking (guest-payable)",
+        "annualMonthly": 3.5,
+        "monthlyRate": 3.5,
+        "freeTier": false,
+        "note": "$3.50/booking service fee ($4.50 custom Stripe); $3.50/mo long-term stays; Gate $25/mo; SMS $5/$25/$40 + per-text.",
+        "sourceUrl": "https://fireflyreservations.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "camplife",
+      "name": "CampLife",
+      "cat": "park-pms",
+      "model": "commercial",
+      "desc": "CampLife: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://software.camplife.com",
+      "pricingUrl": "https://software.camplife.com/pricing",
+      "rate": {
+        "unit": "per_booking",
+        "planName": "$3/booking ($99 min)",
+        "annualMonthly": 3.0,
+        "monthlyRate": 3.0,
+        "minMonthly": 99,
+        "freeTier": false,
+        "note": "$3.00/reservation with $99/mo minimum; Standard starts $99/mo, Premium $249/mo.",
+        "sourceUrl": "https://software.camplife.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "reservationkey",
+      "name": "ReservationKey",
+      "cat": "park-pms",
+      "model": "commercial",
+      "desc": "ReservationKey: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.reservationkey.com",
+      "pricingUrl": "https://www.reservationkey.com/pricing",
+      "rate": {
+        "unit": "site_tier",
+        "planName": "By unit count (16 bands)",
+        "annualMonthly": 41,
+        "monthlyRate": 41,
+        "freeTier": false,
+        "tiers": [
+          {
+            "maxSites": 4,
+            "annualMonthly": 41,
+            "monthlyRate": 41
+          },
+          {
+            "maxSites": 10,
+            "annualMonthly": 49,
+            "monthlyRate": 49
+          },
+          {
+            "maxSites": 15,
+            "annualMonthly": 58,
+            "monthlyRate": 58
+          },
+          {
+            "maxSites": 20,
+            "annualMonthly": 65,
+            "monthlyRate": 65
+          },
+          {
+            "maxSites": 30,
+            "annualMonthly": 79,
+            "monthlyRate": 79
+          },
+          {
+            "maxSites": 40,
+            "annualMonthly": 92,
+            "monthlyRate": 92
+          },
+          {
+            "maxSites": 70,
+            "annualMonthly": 149,
+            "monthlyRate": 149
+          },
+          {
+            "maxSites": 100,
+            "annualMonthly": 192,
+            "monthlyRate": 192
+          },
+          {
+            "maxSites": 150,
+            "annualMonthly": 272,
+            "monthlyRate": 272
+          },
+          {
+            "maxSites": 200,
+            "annualMonthly": 356,
+            "monthlyRate": 356
+          },
+          {
+            "maxSites": 250,
+            "annualMonthly": 440,
+            "monthlyRate": 440
+          },
+          {
+            "maxSites": 300,
+            "annualMonthly": 515,
+            "monthlyRate": 515
+          },
+          {
+            "maxSites": 350,
+            "annualMonthly": 590,
+            "monthlyRate": 590
+          },
+          {
+            "maxSites": 400,
+            "annualMonthly": 675,
+            "monthlyRate": 675
+          },
+          {
+            "maxSites": 450,
+            "annualMonthly": 760,
+            "monthlyRate": 760
+          },
+          {
+            "maxSites": 99999,
+            "annualMonthly": 835,
+            "monthlyRate": 835
+          }
+        ],
+        "note": "4u $41, 10u $49, 20u $65, 30u $79, 40u $92, 70u $149, 100u $192, 200u $356, 300u $515, 500u $835/mo. Channel mgr +$29/mo.",
+        "sourceUrl": "https://www.reservationkey.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "roverpass",
+      "name": "RoverPass",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "RoverPass: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.roverpass.com",
+      "pricingUrl": "https://www.roverpass.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "resnexus",
+      "name": "ResNexus",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "ResNexus: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://resnexus.com",
+      "pricingUrl": "https://resnexus.com/Pricing.html",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "newbook",
+      "name": "Newbook",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Newbook: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.newbook.cloud",
+      "pricingUrl": "https://www.newbook.cloud/get-started/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rmscloud",
+      "name": "RMS Cloud",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "RMS Cloud: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.rmscloud.com",
+      "pricingUrl": "https://www.rmscloud.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "storable-newbook",
+      "name": "Storable Outdoors",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Storable Outdoors: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.storable.com",
+      "pricingUrl": "https://www.storable.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "campgroundmaster",
+      "name": "Campground Master",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Campground Master: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://campgroundmaster.com",
+      "pricingUrl": "https://campgroundmaster.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bonfire",
+      "name": "Bonfire",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Bonfire: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://letsbonfire.com",
+      "pricingUrl": "https://letsbonfire.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sunrise-rv",
+      "name": "Staylist",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Staylist: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.staylist.com",
+      "pricingUrl": "https://www.staylist.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rezstream",
+      "name": "rezStream",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "rezStream: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.rezstream.com",
+      "pricingUrl": "https://www.rezstream.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "thinkreservations",
+      "name": "ThinkReservations",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "ThinkReservations: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.thinkreservations.com",
+      "pricingUrl": "https://www.thinkreservations.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "innroad",
+      "name": "innRoad",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "innRoad: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.innroad.com",
+      "pricingUrl": "https://www.innroad.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "cloudbeds",
+      "name": "Cloudbeds",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Cloudbeds: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.cloudbeds.com",
+      "pricingUrl": "https://www.cloudbeds.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sirvoy",
+      "name": "Sirvoy",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Sirvoy: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://sirvoy.com",
+      "pricingUrl": "https://sirvoy.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "mews-camp",
+      "name": "Mews",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Mews: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.mews.com",
+      "pricingUrl": "https://www.mews.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "webrezpro",
+      "name": "WebRezPro",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "WebRezPro: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://webrezpro.com",
+      "pricingUrl": "https://webrezpro.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "campspot-analytics",
+      "name": "Stayntouch",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Stayntouch: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.stayntouch.com",
+      "pricingUrl": "https://www.stayntouch.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "camping-cloud",
+      "name": "Campground Views",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Campground Views: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.campgroundviews.com",
+      "pricingUrl": "https://www.campgroundviews.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "spot2nite",
+      "name": "Spot2Nite",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Spot2Nite: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.spot2nite.com",
+      "pricingUrl": "https://www.spot2nite.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hipcamp-host",
+      "name": "Hipcamp",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Hipcamp: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.hipcamp.com",
+      "pricingUrl": "https://www.hipcamp.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "thedyrt-pro",
+      "name": "The Dyrt",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "The Dyrt: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://thedyrt.com",
+      "pricingUrl": "https://thedyrt.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "harvest-hosts",
+      "name": "Harvest Hosts",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Harvest Hosts: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://harvesthosts.com",
+      "pricingUrl": "https://harvesthosts.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "glamping-hub",
+      "name": "Glamping Hub",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Glamping Hub: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://glampinghub.com",
+      "pricingUrl": "https://glampinghub.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rvshare-pro",
+      "name": "RVshare",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "RVshare: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://rvshare.com",
+      "pricingUrl": "https://rvshare.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "campflare",
+      "name": "Campflare",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Campflare: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://campflare.com",
+      "pricingUrl": "https://campflare.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "campnab",
+      "name": "Campnab",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Campnab: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://campnab.com",
+      "pricingUrl": "https://campnab.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "aspen-camp",
+      "name": "Aspenware",
+      "cat": "park-pms",
+      "model": "quote",
+      "desc": "Aspenware: Campground, RV park, or outdoor hospitality PMS.",
+      "url": "https://www.aspenware.com",
+      "pricingUrl": "https://www.aspenware.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "smoobu",
+      "name": "Smoobu",
+      "cat": "cabins-tours",
+      "model": "commercial",
+      "desc": "Smoobu: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.smoobu.com",
+      "pricingUrl": "https://www.smoobu.com/en/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Professional Prepaid",
+        "annualMonthly": 29.94,
+        "monthlyRate": 37.43,
+        "freeTier": false,
+        "note": "Prepaid $29.94/mo ($37.43 mo); Flex $31.02/mo + 0.9% fee; Teams Pro+ $47.06/$58.82 mo.",
+        "sourceUrl": "https://www.smoobu.com/en/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "ownerrez",
+      "name": "OwnerRez",
+      "cat": "cabins-tours",
+      "model": "commercial",
+      "desc": "OwnerRez: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.ownerrez.com",
+      "pricingUrl": "https://www.ownerrez.com/pricing",
+      "rate": {
+        "unit": "site_tier",
+        "planName": "By property count",
+        "annualMonthly": 40,
+        "monthlyRate": 40,
+        "freeTier": false,
+        "tiers": [
+          {
+            "maxSites": 1,
+            "annualMonthly": 40,
+            "monthlyRate": 40
+          },
+          {
+            "maxSites": 2,
+            "annualMonthly": 55,
+            "monthlyRate": 55
+          },
+          {
+            "maxSites": 3,
+            "annualMonthly": 70,
+            "monthlyRate": 70
+          },
+          {
+            "maxSites": 4,
+            "annualMonthly": 80,
+            "monthlyRate": 80
+          },
+          {
+            "maxSites": 5,
+            "annualMonthly": 88,
+            "monthlyRate": 88
+          },
+          {
+            "maxSites": 6,
+            "annualMonthly": 96,
+            "monthlyRate": 96
+          },
+          {
+            "maxSites": 8,
+            "annualMonthly": 112,
+            "monthlyRate": 112
+          },
+          {
+            "maxSites": 10,
+            "annualMonthly": 127,
+            "monthlyRate": 127
+          },
+          {
+            "maxSites": 15,
+            "annualMonthly": 162,
+            "monthlyRate": 162
+          },
+          {
+            "maxSites": 25,
+            "annualMonthly": 226,
+            "monthlyRate": 226
+          },
+          {
+            "maxSites": 50,
+            "annualMonthly": 374,
+            "monthlyRate": 374
+          },
+          {
+            "maxSites": 99999,
+            "annualMonthly": 474,
+            "monthlyRate": 474
+          }
+        ],
+        "note": "1 unit $40, 2 $55, 5 $88, 10 $127, 15 $162, 25 $226, 50 $374, 75+ $474+/mo for cabins and lodges.",
+        "sourceUrl": "https://www.ownerrez.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "hospitable",
+      "name": "Hospitable",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Hospitable: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://hospitable.com",
+      "pricingUrl": "https://hospitable.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hostaway",
+      "name": "Hostaway",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Hostaway: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.hostaway.com",
+      "pricingUrl": "https://www.hostaway.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "guesty",
+      "name": "Guesty",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Guesty: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.guesty.com",
+      "pricingUrl": "https://www.guesty.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "uplisting",
+      "name": "Uplisting",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Uplisting: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.uplisting.io",
+      "pricingUrl": "https://www.uplisting.io",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hostfully",
+      "name": "Hostfully",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Hostfully: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.hostfully.com",
+      "pricingUrl": "https://www.hostfully.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "streamline-vrs",
+      "name": "Streamline",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Streamline: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.streamlinevrs.com",
+      "pricingUrl": "https://www.streamlinevrs.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "escapia",
+      "name": "Escapia",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Escapia: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.escapia.com",
+      "pricingUrl": "https://www.escapia.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "checkfront",
+      "name": "Checkfront",
+      "cat": "cabins-tours",
+      "model": "commercial",
+      "desc": "Checkfront: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.checkfront.com",
+      "pricingUrl": "https://www.checkfront.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Base + 3% online fee",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "freeTier": false,
+        "note": "$99/mo base + 3% online booking fee (offline sales free); alternative $225/mo tier listed.",
+        "sourceUrl": "https://www.checkfront.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "rezdy",
+      "name": "Rezdy",
+      "cat": "cabins-tours",
+      "model": "commercial",
+      "desc": "Rezdy: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://rezdy.com",
+      "pricingUrl": "https://rezdy.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Foundation + 3% online",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "freeTier": false,
+        "note": "Foundation $49/mo, Accelerate $99/mo, Expansion $249/mo + 3% per online booking.",
+        "sourceUrl": "https://rezdy.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "fareharbor",
+      "name": "FareHarbor",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "FareHarbor: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://fareharbor.com",
+      "pricingUrl": "https://fareharbor.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bokun",
+      "name": "B\u00f3kun",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "B\u00f3kun: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.bokun.io",
+      "pricingUrl": "https://www.bokun.io",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "peek-pro",
+      "name": "Peek Pro",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Peek Pro: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://pro.peek.com",
+      "pricingUrl": "https://pro.peek.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "xola",
+      "name": "Xola",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Xola: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.xola.com",
+      "pricingUrl": "https://www.xola.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bookeo",
+      "name": "Bookeo",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Bookeo: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.bookeo.com",
+      "pricingUrl": "https://www.bookeo.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "simplybook",
+      "name": "SimplyBook.me",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "SimplyBook.me: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://simplybook.me",
+      "pricingUrl": "https://simplybook.me/en/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "acuity-cw",
+      "name": "Acuity Scheduling",
+      "cat": "cabins-tours",
+      "model": "commercial",
+      "desc": "Acuity Scheduling: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://acuityscheduling.com",
+      "pricingUrl": "https://acuityscheduling.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 16,
+        "monthlyRate": 20,
+        "freeTier": false,
+        "note": "Starter $16/$20 mo, Standard $27/$34 mo, Premium $55/$69 mo (annual/monthly).",
+        "sourceUrl": "https://acuityscheduling.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "setmore-cw",
+      "name": "Setmore",
+      "cat": "cabins-tours",
+      "model": "freemium",
+      "desc": "Setmore: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.setmore.com",
+      "pricingUrl": "https://www.setmore.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 5,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free up to 4 users; Pro $5/user/mo billed annually ($12 monthly).",
+        "sourceUrl": "https://www.setmore.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "savvycal-cw",
+      "name": "SavvyCal",
+      "cat": "cabins-tours",
+      "model": "commercial",
+      "desc": "SavvyCal: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://savvycal.com",
+      "pricingUrl": "https://savvycal.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": false,
+        "note": "Basic $10/user/mo annual ($12 monthly) for guided tour scheduling.",
+        "sourceUrl": "https://savvycal.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "cal-com-cw",
+      "name": "Cal.com",
+      "cat": "cabins-tours",
+      "model": "freemium",
+      "desc": "Cal.com: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://cal.com",
+      "pricingUrl": "https://cal.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Teams",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free individuals; Teams $12/user/mo; Organizations $28/user/mo.",
+        "sourceUrl": "https://cal.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "calendly-cw",
+      "name": "Calendly",
+      "cat": "cabins-tours",
+      "model": "freemium",
+      "desc": "Calendly: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://calendly.com",
+      "pricingUrl": "https://calendly.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free tier; Standard $10/seat/mo; Teams $16/seat/mo.",
+        "sourceUrl": "https://calendly.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "pricelabs",
+      "name": "PriceLabs",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "PriceLabs: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://hello.pricelabs.co",
+      "pricingUrl": "https://hello.pricelabs.co",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "beyond-pricing",
+      "name": "Beyond",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Beyond: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.beyondpricing.com",
+      "pricingUrl": "https://www.beyondpricing.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wheelhouse",
+      "name": "Wheelhouse",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Wheelhouse: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.usewheelhouse.com",
+      "pricingUrl": "https://www.usewheelhouse.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "breezeway",
+      "name": "Breezeway",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Breezeway: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.breezeway.io",
+      "pricingUrl": "https://www.breezeway.io",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "properly",
+      "name": "Properly",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Properly: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.getproperly.com",
+      "pricingUrl": "https://www.getproperly.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "touchstay",
+      "name": "Touch Stay",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Touch Stay: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://touchstay.com",
+      "pricingUrl": "https://touchstay.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "akila-waiver",
+      "name": "Smartwaiver",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "Smartwaiver: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.smartwaiver.com",
+      "pricingUrl": "https://www.smartwaiver.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "waiverforever",
+      "name": "WaiverForever",
+      "cat": "cabins-tours",
+      "model": "quote",
+      "desc": "WaiverForever: Cabin, glamping, tour, or waiver booking software.",
+      "url": "https://www.waiverforever.com",
+      "pricingUrl": "https://www.waiverforever.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wild-energy",
+      "name": "Wild Energy",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Wild Energy: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.wildenergyco.com",
+      "pricingUrl": "https://www.wildenergyco.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ironwifi-cw",
+      "name": "IronWifi",
+      "cat": "wifi-utilities",
+      "model": "commercial",
+      "desc": "IronWifi: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.ironwifi.com",
+      "pricingUrl": "https://www.ironwifi.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Guest WiFi minimum",
+        "annualMonthly": 65,
+        "monthlyRate": 65,
+        "freeTier": false,
+        "note": "Guest WiFi $13/AP/mo ($65/mo minimum); employee RADIUS from $6.50/user/mo.",
+        "sourceUrl": "https://www.ironwifi.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "spotipo-cw",
+      "name": "Spotipo",
+      "cat": "wifi-utilities",
+      "model": "commercial",
+      "desc": "Spotipo: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.spotipo.com",
+      "pricingUrl": "https://www.spotipo.com/pricing-latest",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter portal",
+        "annualMonthly": 59,
+        "monthlyRate": 59,
+        "freeTier": false,
+        "note": "Starter $59/location/mo; Pro $79/location/mo for paid camper WiFi vouchers.",
+        "sourceUrl": "https://www.spotipo.com/pricing-latest",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "purple-cw",
+      "name": "Purple WiFi",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Purple WiFi: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://purple.ai",
+      "pricingUrl": "https://purple.ai",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "clouds-cw",
+      "name": "Cloud4Wi",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Cloud4Wi: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://cloud4wi.ai",
+      "pricingUrl": "https://cloud4wi.ai",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ubiquiti-cw",
+      "name": "UniFi Network",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "UniFi Network: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://ui.com",
+      "pricingUrl": "https://ui.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "unifi-access-cw",
+      "name": "UniFi Access",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "UniFi Access: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://ui.com/door-access",
+      "pricingUrl": "https://ui.com/door-access",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "kisi-cw",
+      "name": "Kisi",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Kisi: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.getkisi.com",
+      "pricingUrl": "https://www.getkisi.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "remotelock-cw",
+      "name": "RemoteLock",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "RemoteLock: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://remotelock.com",
+      "pricingUrl": "https://remotelock.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "igloohome-cw",
+      "name": "igloohome",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "igloohome: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.igloohome.co",
+      "pricingUrl": "https://www.igloohome.co",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "seam-cw",
+      "name": "Seam",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Seam: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.seam.co",
+      "pricingUrl": "https://www.seam.co",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "yale-cw",
+      "name": "Yale Access",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Yale Access: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://shopyalehome.com",
+      "pricingUrl": "https://shopyalehome.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "butterflymx-cw",
+      "name": "ButterflyMX",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "ButterflyMX: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://butterflymx.com",
+      "pricingUrl": "https://butterflymx.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "verkada-cw",
+      "name": "Verkada",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Verkada: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.verkada.com",
+      "pricingUrl": "https://www.verkada.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rhombus-cw",
+      "name": "Rhombus",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Rhombus: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.rhombus.com",
+      "pricingUrl": "https://www.rhombus.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "brivo-cw",
+      "name": "Brivo",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Brivo: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.brivo.com",
+      "pricingUrl": "https://www.brivo.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "salto-cw",
+      "name": "Salto KS",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Salto KS: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.saltoks.com",
+      "pricingUrl": "https://www.saltoks.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "starlink-biz",
+      "name": "Starlink Business",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Starlink Business: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.starlink.com/business",
+      "pricingUrl": "https://www.starlink.com/business",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "peplink",
+      "name": "Peplink",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Peplink: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.peplink.com",
+      "pricingUrl": "https://www.peplink.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "netgear-cw",
+      "name": "NETGEAR Insight",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "NETGEAR Insight: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.netgear.com",
+      "pricingUrl": "https://www.netgear.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "cambium",
+      "name": "Cambium Networks",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Cambium Networks: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.cambiumnetworks.com",
+      "pricingUrl": "https://www.cambiumnetworks.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tengocamp",
+      "name": "Tengointernet",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Tengointernet: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.tengointernet.com",
+      "pricingUrl": "https://www.tengointernet.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "doorking-cw",
+      "name": "DoorKing",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "DoorKing: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.doorking.com",
+      "pricingUrl": "https://www.doorking.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "minut",
+      "name": "Minut",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Minut: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.minut.com",
+      "pricingUrl": "https://www.minut.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ecobee-cw",
+      "name": "ecobee",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "ecobee: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.ecobee.com",
+      "pricingUrl": "https://www.ecobee.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "alert-labs",
+      "name": "Alert Labs",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Alert Labs: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://alertlabs.com",
+      "pricingUrl": "https://alertlabs.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "eagle-eye-cw",
+      "name": "Eagle Eye Networks",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Eagle Eye Networks: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.een.com",
+      "pricingUrl": "https://www.een.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "axis-cw",
+      "name": "Axis Communications",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Axis Communications: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.axis.com",
+      "pricingUrl": "https://www.axis.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "arcules-cw",
+      "name": "Arcules",
+      "cat": "wifi-utilities",
+      "model": "quote",
+      "desc": "Arcules: Campground Wi-Fi, smart lock, gate, or meter tool.",
+      "url": "https://www.arcules.com",
+      "pricingUrl": "https://www.arcules.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "square-pos-cw",
+      "name": "Square POS",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Square POS: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://squareup.com",
+      "pricingUrl": "https://squareup.com/us/en/point-of-sale",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Square Plus",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "freeTier": true,
+        "note": "Free $0/loc/mo; Plus $49/loc/mo; Premium $149/loc/mo for camp store POS.",
+        "sourceUrl": "https://squareup.com/us/en/point-of-sale",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "stripe-cw",
+      "name": "Stripe",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Stripe: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://stripe.com",
+      "pricingUrl": "https://stripe.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "authnet-cw",
+      "name": "Authorize.net",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Authorize.net: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.authorize.net",
+      "pricingUrl": "https://www.authorize.net/sign-up/pricing.html",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Gateway monthly",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "freeTier": false,
+        "note": "$25/mo gateway + 2.9% + $0.30 card transaction (or $0.10 gateway-only).",
+        "sourceUrl": "https://www.authorize.net/sign-up/pricing.html",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "clover-cw",
+      "name": "Clover",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Clover: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.clover.com",
+      "pricingUrl": "https://www.clover.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "shopify-pos-cw",
+      "name": "Shopify POS",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Shopify POS: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.shopify.com/pos",
+      "pricingUrl": "https://www.shopify.com/pos",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "lightspeed-cw",
+      "name": "Lightspeed Retail",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Lightspeed Retail: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.lightspeedhq.com",
+      "pricingUrl": "https://www.lightspeedhq.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "xero-cw",
+      "name": "Xero",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Xero: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.xero.com/us/",
+      "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Early (list USD)",
+        "annualMonthly": 27,
+        "monthlyRate": 27,
+        "freeTier": false,
+        "note": "Standard US list after intro promo: Early $27/mo, Growing $59/mo, Established $97/mo.",
+        "sourceUrl": "https://www.xero.com/us/pricing-plans/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "quickbooks-cw",
+      "name": "QuickBooks Online",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "QuickBooks Online: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://quickbooks.intuit.com",
+      "pricingUrl": "https://quickbooks.intuit.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "zoho-books-cw",
+      "name": "Zoho Books",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Zoho Books: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.zoho.com/books/",
+      "pricingUrl": "https://www.zoho.com/books/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wave-cw",
+      "name": "Wave",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Wave: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.waveapps.com",
+      "pricingUrl": "https://www.waveapps.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "slicktext-cw",
+      "name": "SlickText",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "SlickText: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.slicktext.com",
+      "pricingUrl": "https://www.slicktext.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "500 SMS credits",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "freeTier": false,
+        "note": "$29/mo (500 SMS), $49 (1k), $79 (2k), $129 (3.5k), $169 (5k) for arrival alerts.",
+        "sourceUrl": "https://www.slicktext.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "simpletexting-cw",
+      "name": "SimpleTexting",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "SimpleTexting: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://simpletexting.com",
+      "pricingUrl": "https://simpletexting.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Annual 6,000 credits/yr",
+        "annualMonthly": 33.2,
+        "monthlyRate": 33.2,
+        "freeTier": false,
+        "note": "From $33.20/mo billed yearly ($398.40/yr) for 6,000 credits; extra 5.5c each.",
+        "sourceUrl": "https://simpletexting.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "textrequest-cw",
+      "name": "Text Request",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Text Request: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.textrequest.com",
+      "pricingUrl": "https://www.textrequest.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "twilio-cw",
+      "name": "Twilio",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Twilio: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.twilio.com",
+      "pricingUrl": "https://www.twilio.com/en-us/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "brevo-cw",
+      "name": "Brevo",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Brevo: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.brevo.com",
+      "pricingUrl": "https://www.brevo.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter (5k emails)",
+        "annualMonthly": 8.08,
+        "monthlyRate": 9,
+        "freeTier": true,
+        "note": "Starter $9/mo or $97/yr ($8.08/mo eff.); Standard $18/mo or $194/yr.",
+        "sourceUrl": "https://www.brevo.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "mailchimp-cw",
+      "name": "Mailchimp",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Mailchimp: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://mailchimp.com",
+      "pricingUrl": "https://mailchimp.com/pricing/marketing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials",
+        "annualMonthly": 13,
+        "monthlyRate": 13,
+        "freeTier": true,
+        "note": "Free 250 contacts; Essentials $13/mo; Standard $20/mo; Premium $350/mo.",
+        "sourceUrl": "https://mailchimp.com/pricing/marketing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "klaviyo-cw",
+      "name": "Klaviyo",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Klaviyo: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.klaviyo.com",
+      "pricingUrl": "https://www.klaviyo.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "docusign-cw",
+      "name": "Docusign",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Docusign: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.docusign.com",
+      "pricingUrl": "https://www.docusign.com/products-and-pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal (5 env/mo)",
+        "annualMonthly": 11,
+        "monthlyRate": 11,
+        "freeTier": false,
+        "note": "Personal $11/mo ($132/yr); Standard $30/user/mo annual; Business Pro $45/user.",
+        "sourceUrl": "https://www.docusign.com/products-and-pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "pandadoc-cw",
+      "name": "PandaDoc",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "PandaDoc: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.pandadoc.com",
+      "pricingUrl": "https://www.pandadoc.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter",
+        "annualMonthly": 19,
+        "monthlyRate": 35,
+        "freeTier": true,
+        "note": "Free 5 docs/mo; Starter $19/seat/mo annual ($35 mo); Business $49 ($65 mo).",
+        "sourceUrl": "https://www.pandadoc.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "dropbox-sign-cw",
+      "name": "Dropbox Sign",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Dropbox Sign: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://sign.dropbox.com",
+      "pricingUrl": "https://sign.dropbox.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "helpscout-cw",
+      "name": "Help Scout",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Help Scout: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.helpscout.com",
+      "pricingUrl": "https://www.helpscout.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 25,
+        "monthlyRate": 30,
+        "freeTier": false,
+        "note": "Standard $25/user/mo annual ($30 monthly); Plus $45 ($54 monthly).",
+        "sourceUrl": "https://www.helpscout.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zendesk-cw",
+      "name": "Zendesk",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Zendesk: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.zendesk.com",
+      "pricingUrl": "https://www.zendesk.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Support Team",
+        "annualMonthly": 19,
+        "monthlyRate": 19,
+        "freeTier": false,
+        "note": "Support Team $19/agent/mo annual; Suite Team $55; Suite Pro $115.",
+        "sourceUrl": "https://www.zendesk.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "crisp-cw",
+      "name": "Crisp",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Crisp: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://crisp.chat",
+      "pricingUrl": "https://crisp.chat/en/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Mini (per workspace)",
+        "annualMonthly": 45,
+        "monthlyRate": 45,
+        "freeTier": true,
+        "note": "Flat workspace pricing: Mini $45/mo and Essentials $95/mo.",
+        "sourceUrl": "https://crisp.chat/en/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "intercom-cw",
+      "name": "Intercom",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Intercom: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.intercom.com",
+      "pricingUrl": "https://www.intercom.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "openphone-cw",
+      "name": "Quo (OpenPhone)",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Quo (OpenPhone): Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.openphone.com",
+      "pricingUrl": "https://www.quo.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter (Quo)",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "freeTier": false,
+        "note": "Quo (OpenPhone): Starter $15/user/mo annual ($19 mo), Business $23 ($33 mo).",
+        "sourceUrl": "https://www.quo.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "nextiva-cw",
+      "name": "Nextiva",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Nextiva: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.nextiva.com",
+      "pricingUrl": "https://www.nextiva.com/nextiva-pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Go",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": false,
+        "note": "Go $10/user/mo, Business $25/user/mo, CX $75/user/mo for park phone lines.",
+        "sourceUrl": "https://www.nextiva.com/nextiva-pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "dialpad-cw",
+      "name": "Dialpad",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Dialpad: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.dialpad.com",
+      "pricingUrl": "https://www.dialpad.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Voice Essentials",
+        "annualMonthly": 39,
+        "monthlyRate": 39,
+        "freeTier": false,
+        "note": "Voice Essentials $39/user/mo; Advanced $59; Contact Center $89.",
+        "sourceUrl": "https://www.dialpad.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "ringcentral-cw",
+      "name": "RingCentral",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "RingCentral: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.ringcentral.com",
+      "pricingUrl": "https://www.ringcentral.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "deputy-cw",
+      "name": "Deputy",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "Deputy: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.deputy.com",
+      "pricingUrl": "https://www.deputy.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Core",
+        "annualMonthly": 5,
+        "monthlyRate": 5,
+        "freeTier": false,
+        "note": "Core $5/user/mo, $6.50 Ops, $9 Pro for seasonal park crew shifts.",
+        "sourceUrl": "https://www.deputy.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "homebase-cw",
+      "name": "Homebase",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Homebase: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://joinhomebase.com",
+      "pricingUrl": "https://www.joinhomebase.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials (per loc)",
+        "annualMonthly": 30,
+        "monthlyRate": 30,
+        "freeTier": true,
+        "note": "Free 1 loc (<=10 staff); Essentials $30/loc/mo; All-in-One $120/loc/mo.",
+        "sourceUrl": "https://www.joinhomebase.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "wheniwork-cw",
+      "name": "When I Work",
+      "cat": "pos-guest-ops",
+      "model": "commercial",
+      "desc": "When I Work: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://wheniwork.com",
+      "pricingUrl": "https://wheniwork.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essentials",
+        "annualMonthly": 2.5,
+        "monthlyRate": 2.5,
+        "freeTier": false,
+        "note": "Essentials $2.50/user/mo, Pro $5, Premium $8 for campground rosters.",
+        "sourceUrl": "https://wheniwork.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "slack-cw",
+      "name": "Slack",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Slack: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://slack.com",
+      "pricingUrl": "https://slack.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 7.25,
+        "monthlyRate": 8.75,
+        "freeTier": true,
+        "note": "Free 90-day history; Pro $7.25/user/mo annual ($8.75 mo); Business+ $15.",
+        "sourceUrl": "https://slack.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "notion-cw",
+      "name": "Notion",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Notion: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.notion.so",
+      "pricingUrl": "https://www.notion.so/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Plus",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free personal; Plus $10/seat/mo; Business $20/seat/mo for park SOPs.",
+        "sourceUrl": "https://www.notion.so/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "airtable-cw",
+      "name": "Airtable",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Airtable: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.airtable.com",
+      "pricingUrl": "https://www.airtable.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Team",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "freeTier": true,
+        "note": "Team $20/user/mo annual; Business $45/user/mo annual.",
+        "sourceUrl": "https://www.airtable.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "linear-cw",
+      "name": "Linear",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Linear: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://linear.app",
+      "pricingUrl": "https://linear.app/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free (2 teams, 250 issues); Basic $10/user/mo annual.",
+        "sourceUrl": "https://linear.app/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zapier-cw",
+      "name": "Zapier",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Zapier: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://zapier.com",
+      "pricingUrl": "https://zapier.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Professional (750 tasks)",
+        "annualMonthly": 19.99,
+        "monthlyRate": 19.99,
+        "freeTier": true,
+        "note": "Free 100 tasks/mo; Professional from $19.99/mo annual; Team from $69/mo.",
+        "sourceUrl": "https://zapier.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "make-cw",
+      "name": "Make",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Make: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.make.com",
+      "pricingUrl": "https://www.make.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "webflow-cw",
+      "name": "Webflow",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Webflow: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://webflow.com",
+      "pricingUrl": "https://webflow.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic site",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "freeTier": true,
+        "note": "Basic $15/mo yearly; CMS $25/mo yearly for park marketing sites.",
+        "sourceUrl": "https://webflow.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "framer-cw",
+      "name": "Framer",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Framer: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.framer.com",
+      "pricingUrl": "https://www.framer.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic site",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free subdomain; Basic $10/mo yearly; Pro $30/mo yearly.",
+        "sourceUrl": "https://www.framer.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "squarespace-cw",
+      "name": "Squarespace",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Squarespace: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.squarespace.com",
+      "pricingUrl": "https://www.squarespace.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wix-cw",
+      "name": "Wix",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Wix: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.wix.com",
+      "pricingUrl": "https://www.wix.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "brightlocal-cw",
+      "name": "BrightLocal",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "BrightLocal: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.brightlocal.com",
+      "pricingUrl": "https://www.brightlocal.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "birdeye-cw",
+      "name": "Birdeye",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Birdeye: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://birdeye.com",
+      "pricingUrl": "https://birdeye.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "podium-cw",
+      "name": "Podium",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "Podium: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.podium.com",
+      "pricingUrl": "https://www.podium.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "nicejob-cw",
+      "name": "NiceJob",
+      "cat": "pos-guest-ops",
+      "model": "quote",
+      "desc": "NiceJob: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://nicejob.com",
+      "pricingUrl": "https://nicejob.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sortly-cw",
+      "name": "Sortly",
+      "cat": "pos-guest-ops",
+      "model": "freemium",
+      "desc": "Sortly: Camp store POS, SMS, phone, or guest ops tool.",
+      "url": "https://www.sortly.com",
+      "pricingUrl": "https://www.sortly.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Advanced (annual)",
+        "annualMonthly": 24,
+        "monthlyRate": 49,
+        "freeTier": true,
+        "note": "Free 100 items; Advanced $24/mo annual ($49 mo); Ultra $74 ($149 mo).",
+        "sourceUrl": "https://www.sortly.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "listmonk-oss",
+      "name": "Listmonk",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single\u2026",
+      "url": "https://listmonk.app",
+      "pricingUrl": "https://github.com/knadh/listmonk",
+      "rate": null,
+      "oss": {
+        "repo": "knadh/listmonk",
+        "license": "AGPL-3.0",
+        "stars": 24845,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "krayin-crm-oss",
+      "name": "Krayin CRM",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales",
+      "url": "https://krayincrm.com",
+      "pricingUrl": "https://github.com/krayin/laravel-crm",
+      "rate": null,
+      "oss": {
+        "repo": "krayin/laravel-crm",
+        "license": "MIT",
+        "stars": 24424,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "docmost-oss",
+      "name": "Docmost",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source\u2026",
+      "url": "https://docmost.com",
+      "pricingUrl": "https://github.com/docmost/docmost",
+      "rate": null,
+      "oss": {
+        "repo": "docmost/docmost",
+        "license": "AGPL-3.0",
+        "stars": 22740,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "docuseal-oss",
+      "name": "DocuSeal",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Open source DocuSign alternative. Create, fill, and sign digital documents",
+      "url": "https://www.docuseal.com",
+      "pricingUrl": "https://github.com/docusealco/docuseal",
+      "rate": null,
+      "oss": {
+        "repo": "docusealco/docuseal",
+        "license": "AGPL-3.0",
+        "stars": 19409,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "qloapps-oss",
+      "name": "QloApps",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business\u2026",
+      "url": "https://qloapps.com",
+      "pricingUrl": "https://github.com/Qloapps/QloApps",
+      "rate": null,
+      "oss": {
+        "repo": "Qloapps/QloApps",
+        "license": "OSL-3.0",
+        "stars": 14702,
+        "pushedAt": "2026-12-15",
+        "archived": false
+      }
+    },
+    {
+      "slug": "zammad-oss",
+      "name": "Zammad",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Zammad is a web based open source helpdesk/customer support",
+      "url": "https://zammad.org",
+      "pricingUrl": "https://github.com/zammad/zammad",
+      "rate": null,
+      "oss": {
+        "repo": "zammad/zammad",
+        "license": "AGPL-3.0",
+        "stars": 6230,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "killbill-oss",
+      "name": "Kill Bill",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Open-Source Subscription Billing & Payments",
+      "url": "https://killbill.io",
+      "pricingUrl": "https://github.com/killbill/killbill",
+      "rate": null,
+      "oss": {
+        "repo": "killbill/killbill",
+        "license": "Apache-2.0",
+        "stars": 5917,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "plunk-oss",
+      "name": "Plunk",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "The Open-Source Email",
+      "url": "https://www.useplunk.com",
+      "pricingUrl": "https://github.com/useplunk/plunk",
+      "rate": null,
+      "oss": {
+        "repo": "useplunk/plunk",
+        "license": "AGPL-3.0",
+        "stars": 5689,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "freescout-oss",
+      "name": "FreeScout",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "FreeScout \u2014 Free self-hosted help desk & shared mailbox (Zendesk / Help Scout",
+      "url": "https://freescout.net",
+      "pricingUrl": "https://github.com/freescout-help-desk/freescout",
+      "rate": null,
+      "oss": {
+        "repo": "freescout-help-desk/freescout",
+        "license": "AGPL-3.0",
+        "stars": 4744,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "easyappointments-oss",
+      "name": "Easy!Appointments",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": ":date: Easy!Appointments - Self Hosted Appointment",
+      "url": "https://easyappointments.org",
+      "pricingUrl": "https://github.com/alextselegidis/easyappointments",
+      "rate": null,
+      "oss": {
+        "repo": "alextselegidis/easyappointments",
+        "license": "GPL-3.0",
+        "stars": 4567,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "solidinvoice-oss",
+      "name": "SolidInvoice",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Simple and elegant invoicing",
+      "url": "http://solidinvoice.co",
+      "pricingUrl": "https://github.com/SolidInvoice/SolidInvoice",
+      "rate": null,
+      "oss": {
+        "repo": "SolidInvoice/SolidInvoice",
+        "license": "MIT",
+        "stars": 1006,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "librebooking-oss",
+      "name": "LibreBooking",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "LibreBooking is an open-source resource scheduling solution. It provides a flexible, mobile-friendly,\u2026",
+      "url": "https://librebooking.readthedocs.io/",
+      "pricingUrl": "https://github.com/LibreBooking/librebooking",
+      "rate": null,
+      "oss": {
+        "repo": "LibreBooking/librebooking",
+        "license": "GPL-3.0",
+        "stars": 873,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "seatsurfing-oss",
+      "name": "Seatsurfing",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "Desk sharing, room reservation, free seating, and co-working for",
+      "url": "https://seatsurfing.io",
+      "pricingUrl": "https://github.com/seatsurfing/seatsurfing",
+      "rate": null,
+      "oss": {
+        "repo": "seatsurfing/seatsurfing",
+        "license": "GPL-3.0",
+        "stars": 324,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "classroombookings-oss",
+      "name": "classroombookings",
+      "cat": "oss-lodging",
+      "model": "oss",
+      "desc": "The open source hassle-free room booking system for",
+      "url": "https://www.classroombookings.com/",
+      "pricingUrl": "https://github.com/classroombookings/classroombookings",
+      "rate": null,
+      "oss": {
+        "repo": "classroombookings/classroombookings",
+        "license": "AGPL-3.0",
+        "stars": 227,
+        "pushedAt": "2026-11-27",
+        "archived": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "slug": "glamping-cabin-and-tour-booking-fees-2026",
+  "title": "Glamping, Cabin & Activity Booking Fees Guide (2026)",
+  "subtitle": "How percentage booking fees, flat property brackets, and per-seat tour schedulers stack up across Checkfront, Rezdy, OwnerRez, Smoobu, Acuity Scheduling, Setmore, SavvyCal, Cal.com, Calendly, and quote-only leaders.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Figures reflect published USD vendor rate sheets verified on 2026-12-25 and may change without notice. This guide is NOT land-use, zoning, or campground permitting legal advice, NOT electrical, septic, or water-utility code certification, NOT fire safety certification, and NOT PCI-DSS compliance sign-off. Verify final fee terms, online surcharge handling, card-processing fees, and taxes directly with each vendor before committing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why 3% Fees Beat Flat Plans Early — and Lose Fast at Scale",
+      "paragraphs": [
+        "Glamping camps, boutique cabin resorts, and guided outdoor outfitters sit in a tricky pricing zone between campground PMS tools and tour-booking platforms. Many operators pair overnight cabins with kayak rentals, horseback rides, or stargazing tours, then get surprised when a seemingly modest 3% online booking fee becomes their largest software expense by mid-summer.",
+        "Two distinct fee structures dominate this market in 2026. Tour-oriented platforms such as Checkfront ($99/month base + 3% online booking fee; offline sales free; alternative $225/month tier listed) and Rezdy (Foundation $49/month, Accelerate $99/month, Expansion $249/month, each + 3% per online booking) tie software cost directly to online booking revenue. Flat property platforms like OwnerRez ($40/month for 1 unit up to $474+/month for 75+ units) and Smoobu (Prepaid $29.94/month annual / $37.43 monthly; Teams Pro+ $47.06/$58.82; or Flex $31.02/month + 0.9%) keep marginal cost near zero as nightly rates climb.",
+        "For low-ticket guided activities, appointment schedulers avoid percentage fees entirely. Acuity Scheduling bills flat per tier (Starter $16 annual / $20 monthly, Standard $27/$34, Premium $55/$69), while Setmore (Free up to 4 users; Pro $5/user/mo annual or $12 monthly), SavvyCal (Basic $10/user/mo annual or $12 monthly), Cal.com (Free individuals; Teams $12/user/mo; Organizations $28/user/mo), and Calendly (Free tier; Standard $10/seat/mo; Teams $16/seat/mo) bill per staff seat.",
+        "The math below pinpoints exact dollar crossovers across online booking revenue, average ticket size, phone/walk-in share, and team headcount. Use these tables to decide when to stay on a 3% plan, when to switch to a flat unit bracket, and when a quote-only platform such as FareHarbor, Cloudbeds, Sirvoy, Hostaway, or Guesty belongs on your shortlist."
+      ],
+      "bullets": [
+        "At $10,000/month in online bookings, a 3% commission alone adds $300 — pushing Rezdy Foundation to $349/mo and Checkfront / Rezdy Accelerate to $399/mo, compared with $127/mo on OwnerRez (10 units) or $121.02/mo on Smoobu Flex.",
+        "At $50,000/month in online bookings, Rezdy Foundation costs $1,549/mo and Checkfront costs $1,599/mo — more than four times OwnerRez's 50-unit tier ($374/mo).",
+        "Comparing 3% directly against per-booking park software: $3.00 (CampLife) ties 3% at exactly $100 average booking value, and $3.50 (Firefly) ties 3% at $116.67. Above those ticket values, flat per-booking fees beat 3% every time.",
+        "Checkfront excludes offline sales from its 3% fee, so operators taking 50% or more of bookings by phone or walk-in cut their effective rate dramatically compared with 100% online checkouts.",
+        "Small tour desks with 1 to 4 guides often run free on Setmore (up to 4 users) or $16/mo on Acuity Starter, avoiding percentage fees altogether until equipment inventory or OTA distribution is required."
+      ]
+    },
+    {
+      "heading": "2026 Verified Rate Card Comparison: Lodging, Tour & Scheduling Tools",
+      "paragraphs": [
+        "The table below puts every verified 2026 USD rate sheet relevant to glamping sites, cabins, and outdoor activity desks into a single view. Cross-reference rows from park PMS leaders (Firefly Reservations and CampLife) appear alongside pure cabin and tour tools because multi-use camps often run one system for overnight units and a second tool for rentals or tours.",
+        "Note the critical distinction between software booking fees and payment-processing charges. Every percentage listed for Checkfront, Rezdy, and Smoobu Flex is a vendor booking fee charged on top of standard credit-card processing (for context, Authorize.net lists $25/month plus 2.9% + $0.30 per card transaction, or $0.10 gateway-only). Adding 3% software commission plus ~2.9% card processing yields roughly 5.9% total variable deductions on every online checkout unless part of that fee is charged to the guest.",
+        "Confirm annual versus monthly billing carefully before budgeting. Setmore Pro jumps from $5/user/month annually to $12/user/month monthly (a 140% difference). Smoobu Prepaid shifts from $29.94/month annually to $37.43/month monthly, and Acuity Premium shifts from $55/month to $69/month."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Segment",
+          "Published 2026 USD Base",
+          "Variable Fee",
+          "Key Billing Caveats"
+        ],
+        "rows": [
+          [
+            "Checkfront",
+            "Cabins & tours",
+            "$99/mo base (alt. $225/mo tier listed)",
+            "3% online bookings",
+            "Offline/desk sales free of 3% fee; confirm $225 tier terms"
+          ],
+          [
+            "Rezdy",
+            "Tours & activities",
+            "Foundation $49, Accelerate $99, Expansion $249/mo",
+            "3% per online booking",
+            "Reseller & distribution tools vary by tier"
+          ],
+          [
+            "OwnerRez",
+            "Cabins & lodges",
+            "1u $40, 2u $55, 5u $88, 10u $127, 15u $162, 25u $226, 50u $374, 75+u $474+/mo",
+            "None listed",
+            "Scales strictly by property/unit count"
+          ],
+          [
+            "Smoobu",
+            "Cabins & rentals",
+            "Prepaid $29.94/$37.43; Flex $31.02; Teams Pro+ $47.06/$58.82 mo",
+            "0.9% on Flex only",
+            "Confirm multi-unit eligibility; annual beats monthly"
+          ],
+          [
+            "Acuity Scheduling",
+            "Appointments & tours",
+            "Starter $16/$20, Standard $27/$34, Premium $55/$69 mo",
+            "None listed",
+            "Flat tier billing (annual / monthly); no seat multiplier"
+          ],
+          [
+            "Setmore",
+            "Activity scheduling",
+            "Free up to 4 users; Pro $5/user annual ($12 mo)",
+            "None listed",
+            "Free tier handles lean guide rosters up to 4 staff"
+          ],
+          [
+            "SavvyCal",
+            "Guided tour booking",
+            "Basic $10/user/mo annual ($12 mo)",
+            "None listed",
+            "Clean scheduling links; no property inventory map"
+          ],
+          [
+            "Cal.com",
+            "Team scheduling",
+            "Free solo; Teams $12/user/mo; Orgs $28/user/mo",
+            "None listed",
+            "Scales cleanly by guide/desk user count"
+          ],
+          [
+            "Calendly",
+            "Appointments",
+            "Free tier; Standard $10/seat/mo; Teams $16/seat/mo",
+            "None listed",
+            "Popular for private tours, group quotes & sales calls"
+          ],
+          [
+            "Firefly Reservations",
+            "RV/park cross-ref",
+            "$0 min listed; $3.50/mo long-term stays",
+            "$3.50/bk ($4.50 Stripe)",
+            "Flat per-booking alternative to 3% on high-ADR stays"
+          ],
+          [
+            "CampLife",
+            "RV/park cross-ref",
+            "$99/mo minimum; Standard $99, Premium $249/mo",
+            "$3.00/reservation",
+            "Exact 33-booking monthly minimum crossover"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Online Booking Revenue Crossover: $1,000 to $100,000 per Month",
+      "paragraphs": [
+        "Percentage booking fees look painless during launch week when online volume sits at $1,000 or $2,500 per month. On $1,000 in online revenue, Rezdy Foundation costs just $79 ($49 base + $30 fee), which beats OwnerRez's 10-unit tier ($127) and even OwnerRez's 5-unit tier ($88). That early savings is exactly why new glamping sites and tour startups gravitate toward 3% platforms.",
+        "The curve bends steeply once online volume crosses $5,000 to $15,000 per month — a routine figure for just 6 to 10 luxury glamping tents or a busy weekend paddle-rental fleet. At $15,000 in online revenue, 3% alone adds $450/month, lifting Rezdy Foundation to $499/month, Checkfront / Rezdy Accelerate to $549/month, and Rezdy Expansion to $699/month. Smoobu Flex (0.9%) rises far more gently to $166.02/month.",
+        "At $50,000 and $100,000 per month in online volume, the gap explodes into five figures annually. Checkfront at $100,000 online revenue reaches $3,099/month ($37,188/year) before card processing, while OwnerRez's 50-unit flat rate stays at $374/month ($4,488/year) — a raw software difference of $32,700 per year."
+      ],
+      "table": {
+        "headers": [
+          "Online Revenue/Mo",
+          "Rezdy Fdn ($49+3%)",
+          "CF / Rezdy Acc ($99+3%)",
+          "Rezdy Exp ($249+3%)",
+          "Smoobu Flex ($31.02+0.9%)",
+          "Smoobu Prepaid",
+          "OwnerRez 10u",
+          "OwnerRez 25u",
+          "OwnerRez 50u"
+        ],
+        "rows": [
+          [
+            "$1,000",
+            "$79",
+            "$129",
+            "$279",
+            "$40.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$2,500",
+            "$124",
+            "$174",
+            "$324",
+            "$53.52",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$5,000",
+            "$199",
+            "$249",
+            "$399",
+            "$76.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$10,000",
+            "$349",
+            "$399",
+            "$549",
+            "$121.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$15,000",
+            "$499",
+            "$549",
+            "$699",
+            "$166.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$25,000",
+            "$799",
+            "$849",
+            "$999",
+            "$256.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$50,000",
+            "$1,549",
+            "$1,599",
+            "$1,749",
+            "$481.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ],
+          [
+            "$100,000",
+            "$3,049",
+            "$3,099",
+            "$3,249",
+            "$931.02",
+            "$29.94",
+            "$127",
+            "$226",
+            "$374"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Break-Even Thresholds: When Flat Fees Beat Percentage Plans",
+      "paragraphs": [
+        "Instead of eyeballing the revenue table, compute your exact monthly break-even online revenue using the formula: Break-Even Revenue = (Flat Monthly Fee − Variable Plan Base Fee) ÷ Percentage Rate. Any dollar of online bookings above that threshold favors the flat plan every single month.",
+        "Two notable results jump out from the table below. First, OwnerRez 10 units ($127/month) beats Checkfront and Rezdy Accelerate ($99 + 3%) at just $933.33 in monthly online revenue — less than four weekend cabin stays. Second, OwnerRez 25 units ($226/month) beats Checkfront ($99 + 3%) at $4,233.33/month and Rezdy Foundation ($49 + 3%) at $5,900/month.",
+        "Notice also Checkfront's alternative $225/month tier mentioned on its public rate sheet. If that tier waives the 3% online booking fee for qualifying accounts, its crossover against Checkfront's $99 + 3% plan sits at ($225 − $99) ÷ 0.03 = $4,200/month in online revenue. Always confirm in writing whether an alternative flat tier truly removes the 3% fee or simply changes feature entitlements."
+      ],
+      "table": {
+        "headers": [
+          "Flat Benchmark Plan",
+          "Flat Fee/Mo",
+          "Beats Rezdy Fdn ($49+3%)",
+          "Beats CF / Acc ($99+3%)",
+          "Beats Rezdy Exp ($249+3%)",
+          "Beats Smoobu Flex ($31.02+0.9%)"
+        ],
+        "rows": [
+          [
+            "Smoobu Prepaid (annual)",
+            "$29.94",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "Day 1 ($0)"
+          ],
+          [
+            "Smoobu Teams Pro+ (annual)",
+            "$47.06",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "$1,782.22/mo"
+          ],
+          [
+            "ReservationKey (10u)",
+            "$49",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "$1,997.78/mo"
+          ],
+          [
+            "ReservationKey (20u)",
+            "$65",
+            "$533.33/mo",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "$3,775.56/mo"
+          ],
+          [
+            "OwnerRez (5u)",
+            "$88",
+            "$1,300/mo",
+            "Day 1 ($0)",
+            "Day 1 ($0)",
+            "$6,331.11/mo"
+          ],
+          [
+            "OwnerRez (10u)",
+            "$127",
+            "$2,600/mo",
+            "$933.33/mo",
+            "Day 1 ($0)",
+            "$10,664.44/mo"
+          ],
+          [
+            "OwnerRez (15u)",
+            "$162",
+            "$3,766.67/mo",
+            "$2,100/mo",
+            "Day 1 ($0)",
+            "$14,553.33/mo"
+          ],
+          [
+            "OwnerRez (25u)",
+            "$226",
+            "$5,900/mo",
+            "$4,233.33/mo",
+            "Day 1 ($0)",
+            "$21,664.44/mo"
+          ],
+          [
+            "OwnerRez (50u)",
+            "$374",
+            "$10,833.33/mo",
+            "$9,166.67/mo",
+            "$4,166.67/mo",
+            "$38,108.89/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ticket Value (ADR) Crossover: 3% Commission vs. Flat Per-Booking Fees",
+      "paragraphs": [
+        "High-end glamping domes, lakeside A-frame cabins, and multi-night RV stays carry very different average booking values (ABV) than two-hour canoe rentals. That difference determines whether a percentage fee (3% or 0.9%) costs more or less than a flat per-booking fee ($3.00 on CampLife, $3.50 standard on Firefly, or $4.50 custom Stripe on Firefly).",
+        "For short $50 or $75 kayak rentals, 3% equals $1.50 or $2.25 — cheaper than $3.00 or $3.50 per booking. That is why tour operators selling low-ticket slots lean toward percentage tools or flat appointment schedulers rather than RV park per-booking systems. The exact crossover hits $100.00 ABV for CampLife ($3.00 ÷ 0.03) and $116.67 ABV for Firefly standard ($3.50 ÷ 0.03).",
+        "Above $150 per reservation, flat per-booking fees crush 3%. On a $600 three-night glamping booking, 3% extracts $18.00 before card processing, whereas CampLife takes $3.00 and Firefly takes $3.50 ($4.50 custom Stripe). On a $1,000 family lodge week, 3% jumps to $30.00 per booking while Smoobu Flex (0.9%) takes $9.00 and flat property tools charge $0 marginal software fee. Remember to add card processing separately — the table displays Authorize.net's published 2.9% + $0.30 reference line strictly for visibility."
+      ],
+      "table": {
+        "headers": [
+          "Avg Booking Value",
+          "3% Online Fee",
+          "Smoobu Flex 0.9%",
+          "CampLife ($3.00)",
+          "Firefly ($3.50)",
+          "Firefly Stripe ($4.50)",
+          "Card Ref (2.9%+$0.30)",
+          "Lower Software Fee"
+        ],
+        "rows": [
+          [
+            "$50",
+            "$1.50",
+            "$0.45",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$1.75",
+            "3% fee wins"
+          ],
+          [
+            "$75",
+            "$2.25",
+            "$0.67",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$2.48",
+            "3% fee wins"
+          ],
+          [
+            "$100",
+            "$3",
+            "$0.90",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$3.20",
+            "Tie vs $3.00"
+          ],
+          [
+            "$116.67",
+            "$3.50",
+            "$1.05",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$3.68",
+            "Tie vs $3.50"
+          ],
+          [
+            "$150",
+            "$4.50",
+            "$1.35",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$4.65",
+            "Flat per-bk wins"
+          ],
+          [
+            "$250",
+            "$7.50",
+            "$2.25",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$7.55",
+            "Flat per-bk wins"
+          ],
+          [
+            "$400",
+            "$12",
+            "$3.60",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$11.90",
+            "Flat per-bk wins"
+          ],
+          [
+            "$600",
+            "$18",
+            "$5.40",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$17.70",
+            "Flat per-bk wins"
+          ],
+          [
+            "$1,000",
+            "$30",
+            "$9",
+            "$3.00",
+            "$3.50",
+            "$4.50",
+            "$29.30",
+            "Flat per-bk wins"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Online vs. Offline Booking Mix on Checkfront",
+      "paragraphs": [
+        "One smart detail in Checkfront's pricing note deserves careful modeling: offline bookings entered by staff at the front desk or over the phone carry zero 3% fee. Two resorts earning the exact same $50,000 per month can therefore receive radically different Checkfront invoices depending on how guests book.",
+        "The table below tests $20,000 and $50,000 total monthly booking revenue across five online-share splits, from 0% online (all phone and walk-in) to 100% online self-checkout. It compares Checkfront's $50,000-volume bill directly against Smoobu Flex ($31.02 + 0.9%) and OwnerRez's 50-unit flat band ($374/month).",
+        "At $50,000 monthly revenue with only 25% online ($12,500 online), Checkfront bills $474/month — just $100 more than OwnerRez 50 units ($374). At 100% online, however, Checkfront bills $1,599/month, which is $1,225/month higher than OwnerRez 50 units. Operators who successfully drive more direct web traffic actually widen their savings gap by moving off percentage fees."
+      ],
+      "table": {
+        "headers": [
+          "Booking Channel Mix",
+          "Online Rev ($20k Total)",
+          "Checkfront ($20k Total)",
+          "Online Rev ($50k Total)",
+          "Checkfront ($50k Total)",
+          "Smoobu Flex ($50k)",
+          "CF vs OwnerRez 50u ($374)"
+        ],
+        "rows": [
+          [
+            "0% online / 100% offline",
+            "$0",
+            "$99",
+            "$0",
+            "$99",
+            "$31.02",
+            "-$275"
+          ],
+          [
+            "25% online / 75% offline",
+            "$5,000",
+            "$249",
+            "$12,500",
+            "$474",
+            "$143.52",
+            "$100"
+          ],
+          [
+            "50% online / 50% offline",
+            "$10,000",
+            "$399",
+            "$25,000",
+            "$849",
+            "$256.02",
+            "$475"
+          ],
+          [
+            "75% online / 25% offline",
+            "$15,000",
+            "$549",
+            "$37,500",
+            "$1,224",
+            "$368.52",
+            "$850"
+          ],
+          [
+            "100% online / 0% offline",
+            "$20,000",
+            "$699",
+            "$50,000",
+            "$1,599",
+            "$481.02",
+            "$1,225"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Appointment & Guided Tour Schedulers: Flat vs. Per-Seat Pricing",
+      "paragraphs": [
+        "Not every outdoor business needs an overnight cabin PMS or a 3% tour marketplace. Small guide outfits, fishing charters, private bike rentals, workshop hosts, and camp-hosted craft or wellness sessions often thrive on simple scheduling software with zero booking commission.",
+        "Acuity Scheduling charges a flat plan fee rather than multiplying by staff seat — Starter $16/month annual ($20 monthly), Standard $27 ($34), and Premium $55 ($69). By contrast, Setmore (Free up to 4 users; Pro $5/user/mo annual or $12 monthly), SavvyCal ($10/user/mo annual or $12 monthly), Cal.com (Free solo; Teams $12/user/mo; Organizations $28/user/mo), and Calendly (Free tier; Standard $10/seat/mo; Teams $16/seat/mo) scale with team headcount.",
+        "Watch the 4-to-10 staff swing carefully. For 10 seasonal guides, Calendly Teams hits $160/month and Cal.com Teams hits $120/month, while Setmore Pro annual sits at $50/month ($120/month billed monthly) and Acuity Starter stays flat if its calendar limits match your setup. Pair any scheduler with e-waivers such as Docusign ($11/mo Personal, $30/user/mo Standard annual) or PandaDoc (Free 5 docs/mo; Starter $19/seat/mo annual or $35 monthly) if guests sign release forms before heading onto the water or trail."
+      ],
+      "table": {
+        "headers": [
+          "Team Size",
+          "Acuity Starter (Ann/Mo)",
+          "Acuity Prem (Ann/Mo)",
+          "Setmore Pro (Ann/Mo)",
+          "SavvyCal Basic (Ann/Mo)",
+          "Cal.com Teams",
+          "Calendly Std",
+          "Calendly Teams"
+        ],
+        "rows": [
+          [
+            "1 staff",
+            "$16 / $20",
+            "$55 / $69",
+            "Free ($0)",
+            "$10 / $12",
+            "Free ($0)",
+            "Free ($0)",
+            "$16"
+          ],
+          [
+            "2 staff",
+            "$16 / $20",
+            "$55 / $69",
+            "Free ($0)",
+            "$20 / $24",
+            "$24",
+            "$20",
+            "$32"
+          ],
+          [
+            "4 staff",
+            "$16 / $20",
+            "$55 / $69",
+            "Free ($0)",
+            "$40 / $48",
+            "$48",
+            "$40",
+            "$64"
+          ],
+          [
+            "6 staff",
+            "$16 / $20",
+            "$55 / $69",
+            "$30 / $72",
+            "$60 / $72",
+            "$72",
+            "$60",
+            "$96"
+          ],
+          [
+            "10 staff",
+            "$16 / $20",
+            "$55 / $69",
+            "$50 / $120",
+            "$100 / $120",
+            "$120",
+            "$100",
+            "$160"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Quote-Only Benchmarks & Open-Source Alternatives",
+      "paragraphs": [
+        "Five well-known lodging and tour platforms — FareHarbor, Cloudbeds, Sirvoy, Hostaway, and Guesty — operate as verified live quote-only platforms with no complete public USD rate table in CampWarbler's 2026 verified dataset. Operators evaluating any of them should ask for total effective percentage fees (split clearly between operator-paid and guest-paid surcharges), channel-manager fees, onboarding costs, and minimum annual commitments.",
+        "For technically capable operators wanting $0 software licensing, CampWarbler's clean-SPDX open-source audit lists active, non-archived repositories including EasyAppointments (alextselegidis/easyappointments, GPL-3.0, 4,567 stars), LibreBooking (LibreBooking/librebooking, GPL-3.0, 873 stars), Seatsurfing (seatsurfing/seatsurfing, GPL-3.0, 324 stars), and QloApps (Qloapps/QloApps, OSL-3.0, 14,702 stars). Keep in mind that open-source tools replace license invoices with self-hosting, backup, security patching, and payment-integration responsibility.",
+        "Separate note on catalog completeness: calcom/cal.diy (MIT, 51,089 stars) and alfio-event/alf.io (GPL-3.0, 1,640 stars) carry clean SPDX licenses and remain active, though they were skipped from CampWarbler's visual catalog solely because automated local media capture lacked paired logo and preview assets."
+      ],
+      "bullets": [
+        "FareHarbor (quote-only): verify whether booking fees are billed to the guest at checkout, plus any minimum volume terms or hardware reader fees.",
+        "Cloudbeds & Sirvoy (quote-only): confirm whether pricing scales by room/cabin count, what OTA channel-sync costs extra, and whether seasonal closures pause billing.",
+        "Hostaway & Guesty (quote-only): ask specifically about minimum property counts, onboarding fees, multi-calendar fees, and revenue-share percentages on cabin portfolios.",
+        "EasyAppointments & LibreBooking (OSS, GPL-3.0): practical for self-hosted tour slots or shared camp amenities (saunas, kayaks, pavilions) when technical maintenance exists in-house.",
+        "E-waiver reminder: pair booking flows with clear liability-release tools (Docusign, PandaDoc, or self-hosted DocuSeal AGPL-3.0) — consult qualified counsel on waiver enforceability in your jurisdiction."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When do flat property tiers beat Checkfront or Rezdy's 3% online booking fee?",
+      "a": "OwnerRez 10 units ($127/mo) beats Checkfront and Rezdy Accelerate ($99 + 3%) at just $933.33 in monthly online revenue, and beats Rezdy Foundation ($49 + 3%) at $2,600/mo. OwnerRez 25 units ($226/mo) beats Checkfront ($99 + 3%) at $4,233.33/mo. Above $10,000/mo online revenue, flat property plans almost always save hundreds to thousands of dollars monthly."
+    },
+    {
+      "q": "What is the exact difference between Smoobu Prepaid and Smoobu Flex?",
+      "a": "Smoobu Prepaid costs $29.94/month billed annually ($37.43 billed monthly) with no percentage booking fee listed. Smoobu Flex costs $31.02/month plus a 0.9% booking fee. Because Prepaid annual is already $1.08/month cheaper than Flex's base alone, Flex only appeals to operators prioritizing flexibility over annual prepayment."
+    },
+    {
+      "q": "Should a cabin resort use Checkfront or Firefly Reservations?",
+      "a": "Compare your average booking value (ABV). Checkfront charges 3% on online bookings ($99/mo base; offline sales free), while Firefly lists $3.50/booking ($4.50 custom Stripe). Firefly's $3.50 equals 3% of $116.67. On typical multi-night cabin bookings worth $400–$1,000, $3.50 beats $12–$30 by a wide margin — unless most of your reservations occur offline where Checkfront charges 0%."
+    },
+    {
+      "q": "Do Checkfront and Rezdy's 3% fees include credit card processing?",
+      "a": "No. The 3% online booking fee is a software platform fee separate from merchant processing. As a published reference, Authorize.net charges $25/mo plus 2.9% + $0.30 per card transaction (or $0.10 gateway-only). Always add both lines together when calculating your net payout per booking."
+    },
+    {
+      "q": "Which scheduling tool is cheapest for a 4-guide outdoor tour team?",
+      "a": "Setmore offers a Free tier for up to 4 users ($0/mo), making it the lowest-cost starting point for a lean 4-guide roster. If you upgrade to Pro, Setmore charges $5/user/mo annually ($20/mo total for 4 guides; $48/mo billed monthly). SavvyCal Basic ($10/user/mo annual) and Calendly Standard ($10/seat/mo) run $40/mo for 4 users, while Cal.com Teams ($12/user/mo) runs $48/mo."
+    },
+    {
+      "q": "Why are FareHarbor, Cloudbeds, Sirvoy, Hostaway, and Guesty listed without prices?",
+      "a": "None of those five platforms publish a complete public USD rate table verified in CampWarbler's 2026 snapshot. All five are verified live quote-only platforms. Request itemized quotes showing base subscription, percentage fees, guest-paid surcharges, onboarding charges, and contract length before comparing them to OwnerRez, Smoobu, Checkfront, or Rezdy."
+    },
+    {
+      "q": "Can a glamping operator run overnight tents on Acuity Scheduling or Calendly?",
+      "a": "Appointment schedulers handle time slots well (like a 2-hour kayak tour or sauna session) but lack overnight rate matrices, housekeeping turns, OTA channel sync, and multi-night tax rules. Use them for activities and consultations alongside a dedicated lodging PMS such as OwnerRez, Smoobu, ReservationKey, or Firefly."
+    },
+    {
+      "q": "Does this fee guide provide legal, permitting, safety, or PCI-DSS sign-off?",
+      "a": "No. This page is strictly an informational software pricing reference based on 2026 published rate sheets. It is not land-use, zoning, or permitting legal advice, electrical/septic/water-utility code certification, fire safety certification, or PCI-DSS compliance sign-off."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Checkfront — Official Pricing Page",
+      "url": "https://www.checkfront.com/pricing/"
+    },
+    {
+      "label": "Rezdy — Official Pricing Page",
+      "url": "https://rezdy.com/pricing/"
+    },
+    {
+      "label": "OwnerRez — Official Pricing Page",
+      "url": "https://www.ownerrez.com/pricing"
+    },
+    {
+      "label": "Smoobu — Official Pricing Page",
+      "url": "https://www.smoobu.com/en/pricing/"
+    },
+    {
+      "label": "Acuity Scheduling — Official Pricing Page",
+      "url": "https://acuityscheduling.com/pricing"
+    },
+    {
+      "label": "Setmore — Official Pricing Page",
+      "url": "https://www.setmore.com/pricing"
+    },
+    {
+      "label": "SavvyCal — Official Pricing Page",
+      "url": "https://savvycal.com/pricing"
+    },
+    {
+      "label": "Cal.com — Official Pricing Page",
+      "url": "https://cal.com/pricing"
+    },
+    {
+      "label": "Calendly — Official Pricing Page",
+      "url": "https://calendly.com/pricing"
+    },
+    {
+      "label": "Firefly Reservations — Official Pricing Page",
+      "url": "https://fireflyreservations.com/pricing"
+    },
+    {
+      "label": "CampLife — Official Pricing Page",
+      "url": "https://software.camplife.com/pricing"
+    },
+    {
+      "label": "Authorize.net — Merchant Gateway Pricing",
+      "url": "https://www.authorize.net/sign-up/pricing.html"
+    },
+    {
+      "label": "EasyAppointments — GitHub Repository (GPL-3.0)",
+      "url": "https://github.com/alextselegidis/easyappointments"
+    },
+    {
+      "label": "LibreBooking — GitHub Repository (GPL-3.0)",
+      "url": "https://github.com/LibreBooking/librebooking"
+    }
+  ]
+}

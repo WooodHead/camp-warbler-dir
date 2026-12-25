@@ -1,0 +1,366 @@
+{
+  "slug": "open-source-lodging-and-booking-audit-2026",
+  "title": "Open-Source Lodging & Booking Repository Audit (2026)",
+  "subtitle": "Complete SPDX license and maintenance review of 25 GitHub repositories (343,762 combined stars) evaluated for CampWarbler: 14 surviving active tools, 2 media-skipped repos, and 9 excluded projects.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. NOT land-use, zoning, or campground permitting legal advice, electrical/septic/water-utility code certification, fire safety certification, or PCI-DSS sign-off. Open-source SPDX tags reflect automated repository metadata checks as of 2026-12-25 and do not constitute legal counsel; review LICENSE files directly with a qualified attorney before modifying, bundling, or offering any self-hosted service.",
+  "sections": [
+    {
+      "heading": "Why Automated License and Freshness Screening Comes Before Star Counts",
+      "paragraphs": [
+        "Campground operators, multi-park IT leads, and software buyers often ask whether a free self-hosted GitHub project can replace a commercial reservation or guest-operations subscription. GitHub stars measure developer attention, not whether a repository uses a clean standard license, stays actively maintained, or suits direct commercial deployment.",
+        "To build the open-source section of CampWarbler (DIR-89), we audited 25 candidate GitHub repositories totaling 343,762 stars against three clear checks as of 2026-12-25: non-archived active maintenance (rejecting projects with no commits since 2024), machine-readable standard SPDX license identification (rejecting NOASSERTION or custom mixed-license tags from our modeled $0 open-source catalog), and paired local visual capture (logo plus preview screenshot) for directory listing.",
+        "More than half of the candidate pool failed either the licensing check or visual capture—not because the software is unusable, but because a public pricing directory must separate clearly licensed, active, verifiable entries from ambiguous dual-license repositories or abandoned codebases. Specifically, 14 active clean-SPDX repositories (135,697 stars) survived into the published catalog, 2 clean-SPDX repositories (52,729 stars) were skipped solely for missing paired local media capture, and 9 repositories (155,336 stars) were excluded for NOASSERTION/custom licensing or stale commit history."
+      ],
+      "bullets": [
+        "14 surviving clean-SPDX active repositories: 135,697 combined GitHub stars, all non-archived, modeled at $0 software license.",
+        "2 media-skipped clean-SPDX repositories: 52,729 combined stars (calcom/cal.diy 51,089★ MIT and alfio-event/alf.io 1,640★ GPL-3.0).",
+        "9 excluded repositories: 155,336 combined stars (8 marked NOASSERTION/custom license totaling 146,970★, plus 1 stale AGPL-3.0 repo totaling 8,366★)."
+      ]
+    },
+    {
+      "heading": "Audit Funnel Summary: 25 Candidate Repositories (343,762 Stars)",
+      "paragraphs": [
+        "Looking strictly at star totals highlights why naive star rankings mislead buyers. The single largest excluded project (twentyhq/twenty, 62,707 stars) and the second-largest excluded project (chatwoot/chatwoot, 41,921 stars) together represent 104,628 stars—nearly one-third of all stars across the 25 audited repos—yet both display NOASSERTION license metadata on GitHub because of custom or mixed commercial terms that require manual legal reading before use.",
+        "Even within the 16 repositories that passed both the clean-SPDX check and active-maintenance check (188,426 combined stars), automated media capture dropped two projects from the visual directory. That separation keeps CampWarbler's 149-item catalog strictly 1:1 with verified local logos and previews while still publishing the full repository counts here for readers evaluating self-hosted options directly."
+      ],
+      "table": {
+        "headers": [
+          "Audit Bucket",
+          "Repositories",
+          "Share of 25 Repos",
+          "Combined GitHub Stars",
+          "Share of 343,762 Stars",
+          "Catalog Status"
+        ],
+        "rows": [
+          [
+            "Surviving clean-SPDX active",
+            "14",
+            "56.0%",
+            "135,697",
+            "39.5%",
+            "Published in CampWarbler ($0 license)"
+          ],
+          [
+            "Media-skipped clean-SPDX active",
+            "2",
+            "8.0%",
+            "52,729",
+            "15.3%",
+            "Omitted from visual catalog (media gap)"
+          ],
+          [
+            "Excluded: NOASSERTION / custom",
+            "8",
+            "32.0%",
+            "146,970",
+            "42.8%",
+            "Excluded from $0 OSS catalog"
+          ],
+          [
+            "Excluded: stale (no push since 2024)",
+            "1",
+            "4.0%",
+            "8,366",
+            "2.4%",
+            "Excluded for maintenance age"
+          ],
+          [
+            "Total audited repositories",
+            "25",
+            "100.0%",
+            "343,762",
+            "100.0%",
+            "Full audit record (2026-12-25)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "All 14 Surviving Clean-SPDX Active Repositories (135,697 Stars)",
+      "paragraphs": [
+        "Every repository in the table below passed all three checks: standard GitHub-detected SPDX license, non-archived active push activity (all 14 pushed between 2026-11-27 and 2026-12-25), and complete 1:1 local logo and preview assets inside CampWarbler. Together they sum to exactly 135,697 GitHub stars and carry a $0 software license model—excluding servers, backups, domain registration, TLS upkeep, database administration, email relay delivery, and developer labor.",
+        "Pay attention to the functional split inside the surviving pool. Five projects handle lodging or time/space bookings directly (Qloapps/QloApps, alextselegidis/easyappointments, LibreBooking/librebooking, seatsurfing/seatsurfing, and classroombookings/classroombookings), accounting for 20,693 stars (15.2% of the surviving total). The other nine projects cover companion park operations—newsletters, CRM, SOP wikis, e-waivers, ticketing, recurring billing, transactional email, and invoicing—representing 115,004 stars (84.8% of the surviving total). None of these 14 tools is a dedicated RV-park interactive pad-map PMS with hookup amperage filters without custom work; parks evaluating Qloapps/QloApps or LibreBooking/librebooking should test whether room/resource modeling matches RV site lengths, pull-through flags, and seasonal utility billing before committing."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "SPDX License",
+          "Last Push",
+          "Operational Role",
+          "Subgroup"
+        ],
+        "rows": [
+          ["knadh/listmonk", "24,845", "AGPL-3.0", "2026-12-25", "Guest newsletter & mailing lists", "Companion ops"],
+          ["krayin/laravel-crm", "24,424", "MIT", "2026-12-21", "Group & seasonal lead CRM", "Companion ops"],
+          ["docmost/docmost", "22,740", "AGPL-3.0", "2026-12-24", "Internal park SOP wiki & docs", "Companion ops"],
+          ["docusealco/docuseal", "19,409", "AGPL-3.0", "2026-12-21", "Online liability waivers & forms", "Companion ops"],
+          ["Qloapps/QloApps", "14,702", "OSL-3.0", "2026-12-15", "Cabin & lodging booking engine", "Lodging / booking"],
+          ["zammad/zammad", "6,230", "AGPL-3.0", "2026-12-23", "Multi-channel guest ticketing", "Companion ops"],
+          ["killbill/killbill", "5,917", "Apache-2.0", "2026-12-24", "Recurring billing & metering core", "Companion ops"],
+          ["useplunk/plunk", "5,689", "AGPL-3.0", "2026-12-25", "Transactional email messaging", "Companion ops"],
+          ["freescout-help-desk/freescout", "4,744", "AGPL-3.0", "2026-12-25", "Lightweight shared guest inbox", "Companion ops"],
+          ["alextselegidis/easyappointments", "4,567", "GPL-3.0", "2026-12-21", "Guided tour & call scheduling", "Lodging / booking"],
+          ["SolidInvoice/SolidInvoice", "1,006", "MIT", "2026-12-25", "Basic invoicing & quote PDFs", "Companion ops"],
+          ["LibreBooking/librebooking", "873", "GPL-3.0", "2026-12-25", "Resource, pavilion & gear booking", "Lodging / booking"],
+          ["seatsurfing/seatsurfing", "324", "GPL-3.0", "2026-12-25", "Pad, desk & spot reservation", "Lodging / booking"],
+          ["classroombookings/classroombookings", "227", "AGPL-3.0", "2026-11-27", "Hall, clubhouse & room schedule", "Lodging / booking"],
+          ["Total (14 active repos)", "135,697", "5 SPDX types", "2026-11 to 12", "$0 license (ops costs unmodeled)", "5 core · 9 ops"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Breakdown: Copyleft Dominates Self-Hosted Park Operations",
+      "paragraphs": [
+        "Most surviving repositories are NOT permissive MIT or Apache-2.0 codebases. Network-copyleft AGPL-3.0 accounts for half of the catalog (7 of 14 repos) and 61.8% of all surviving stars (83,884 of 135,697). Another 10.8% sits under OSL-3.0 (Qloapps/QloApps, 14,702 stars), and 4.2% sits under GPL-3.0 (3 repos, 5,764 stars). Combined, strong copyleft licenses cover 11 of the 14 surviving projects and 76.9% of surviving stars (104,350 stars).",
+        "What does that mean practically for a campground operator? Running unmodified AGPL-3.0 or GPL-3.0 software strictly for your own park's internal team generally stays simple, though AGPL-3.0 requires making modified source code available to remote users interacting over a network. The real caution applies if you hire a developer to build custom guest-facing portals or plan to resell modified software to neighboring campgrounds—in those cases, review AGPL-3.0 and OSL-3.0 disclosure clauses with a software licensing attorney before shipping changes. By contrast, permissive MIT (krayin/laravel-crm, SolidInvoice/SolidInvoice) and Apache-2.0 (killbill/killbill) projects account for 3 repos and 31,347 stars (23.1%)."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "License Family",
+          "Repo Count",
+          "Combined Stars",
+          "Share of 135,697 Stars",
+          "Included Repositories"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "Network copyleft",
+            "7",
+            "83,884",
+            "61.8%",
+            "listmonk, docmost, docuseal, zammad, plunk, freescout, classroombookings"
+          ],
+          [
+            "MIT",
+            "Permissive",
+            "2",
+            "25,430",
+            "18.7%",
+            "krayin/laravel-crm, SolidInvoice"
+          ],
+          [
+            "OSL-3.0",
+            "Strong copyleft",
+            "1",
+            "14,702",
+            "10.8%",
+            "Qloapps/QloApps"
+          ],
+          [
+            "Apache-2.0",
+            "Permissive",
+            "1",
+            "5,917",
+            "4.4%",
+            "killbill/killbill"
+          ],
+          [
+            "GPL-3.0",
+            "Strong copyleft",
+            "3",
+            "5,764",
+            "4.2%",
+            "easyappointments, LibreBooking, seatsurfing"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Two Media-Skipped Clean-SPDX Repositories (52,729 Stars)",
+      "paragraphs": [
+        "CampWarbler enforces a strict 1:1 visual parity rule across its 149 catalog entries: every entry shown in the visual directory must carry both a verified local logo file and a verified local preview screenshot. Two genuinely active, cleanly licensed repositories cleared our SPDX and freshness checks completely yet failed automated paired media capture during the 2026-12-25 build run.",
+        "Those two projects are listed clearly below so technical evaluators do not assume they failed legal or maintenance checks. In particular, calcom/cal.diy carries 51,089 GitHub stars under the permissive MIT license with active commits on 2026-12-25—making it larger in star count than any single surviving entry in the visual catalog, though CampWarbler already tracks the commercial Cal.com SaaS tier (Free individuals, Teams $12/user/mo, Organizations $28/user/mo) in its booking fee catalog. Meanwhile, alfio-event/alf.io (1,640 stars, GPL-3.0) offers open-source event ticketing suited to park festivals, concerts, and seasonal workshops."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "SPDX License",
+          "Last Push",
+          "Reason Omitted from Visual Catalog",
+          "Suggested Campground Fit"
+        ],
+        "rows": [
+          [
+            "calcom/cal.diy",
+            "51,089",
+            "MIT",
+            "2026-12-25",
+            "Automated local media capture lacked paired logo+preview",
+            "Self-hosted tour, call & appointment booking"
+          ],
+          [
+            "alfio-event/alf.io",
+            "1,640",
+            "GPL-3.0",
+            "2026-12-15",
+            "Automated local media capture lacked paired logo+preview",
+            "Campground festivals, workshops & day-pass events"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "All 9 Unique License-Excluded and Stale Repositories (155,336 Stars)",
+      "paragraphs": [
+        "Nine candidate repositories totaling 155,336 stars were deliberately excluded from CampWarbler's $0 clean-SPDX catalog. Eight of them (146,970 stars) report NOASSERTION in GitHub's SPDX license API—typically because the repository mixes an open core with proprietary enterprise directories, attaches additional restrictions, or ships a custom non-SPDX license text that automated screening cannot certify as clean open source.",
+        "One repository—crater-invoice-inc/crater (8,366 stars)—carries a valid AGPL-3.0 SPDX license yet failed the active-maintenance rule because its last recorded push occurred on 2024-08-10. Deploying stale invoicing software directly exposed to guest payments creates avoidable security-patch risk compared with actively pushed MIT tools like SolidInvoice/SolidInvoice (last pushed 2026-12-25).",
+        "Notably, openwisp/openwisp-controller (851 stars) was the only candidate targeting outdoor Wi-Fi controller administration, and its NOASSERTION metadata kept it outside the clean-SPDX list; parks needing commercial Wi-Fi portals can compare IronWifi ($13/AP, $65/mo minimum) and Spotipo ($59/$79 per location) instead. Similarly, excluding HiEventsDev/Hi.Events and pretix/pretix does not prohibit a park from using them after legal review—it simply means CampWarbler refuses to mark NOASSERTION repositories as verified clean-SPDX freeware."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "Reported License",
+          "Last Push",
+          "Exact Exclusion Reason",
+          "Closest Surviving Clean-SPDX Peer"
+        ],
+        "rows": [
+          ["twentyhq/twenty", "62,707", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)", "krayin/laravel-crm (MIT)"],
+          ["chatwoot/chatwoot", "41,921", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)", "zammad/zammad or freescout (AGPL-3.0)"],
+          ["formbricks/formbricks", "13,444", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)", "docusealco/docuseal (for forms/waivers)"],
+          ["invoiceninja/invoiceninja", "10,789", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)", "SolidInvoice/SolidInvoice (MIT)"],
+          ["akaunting/akaunting", "10,411", "NOASSERTION", "2026-12-18", "Missing standard SPDX (NOASSERTION/custom)", "SolidInvoice/SolidInvoice (MIT)"],
+          ["crater-invoice-inc/crater", "8,366", "AGPL-3.0", "2024-08-10", "Stale (no push since 2024)", "SolidInvoice/SolidInvoice (MIT)"],
+          ["HiEventsDev/Hi.Events", "4,245", "NOASSERTION", "2026-12-22", "Missing standard SPDX (NOASSERTION/custom)", "alfio-event/alf.io (media-skipped GPL-3.0)"],
+          ["pretix/pretix", "2,602", "NOASSERTION", "2026-12-23", "Missing standard SPDX (NOASSERTION/custom)", "alfio-event/alf.io (media-skipped GPL-3.0)"],
+          ["openwisp/openwisp-controller", "851", "NOASSERTION", "2026-12-23", "Missing standard SPDX (NOASSERTION/custom)", "Commercial: IronWifi / Spotipo"],
+          ["Total excluded (9 unique)", "155,336", "8 NOASSERTION · 1 AGPL", "2024 to 2026", "Excluded from $0 OSS catalog", "Manual legal review required"]
+        ]
+      }
+    },
+    {
+      "heading": "Self-Hosted $0 License vs. Commercial SaaS Annual License Benchmarks",
+      "paragraphs": [
+        "Self-hosted software never costs literally zero dollars in production. While the license row is $0, the park still pays for hosting infrastructure, SSL certificates, automated backups, SMTP relay delivery, software upgrades, security patching, and someone on call when bookings break on Friday night. Because hosting quotes vary sharply by region and workload, the table below lists ONLY verified 2026 USD commercial subscription list prices alongside the $0 license label—avoiding invented hosting guesses.",
+        "For most independent 25- to 75-site parks without an in-house developer, the math strongly favors replacing high-markup peripheral tools first (if you have spare technical capacity) rather than self-hosting core reservations. Saving $20/mo on Notion or $300–$900/yr on a shared inbox carries far less revenue risk than experiencing a booking outage during Memorial Day weekend."
+      ],
+      "table": {
+        "headers": [
+          "Operational Area",
+          "Surviving Clean-SPDX Tool ($0 License)",
+          "Commercial SaaS Reference (Verified 2026 USD)",
+          "Annual SaaS List Cost (12 Mo)",
+          "Operational Trade-Off Note"
+        ],
+        "rows": [
+          [
+            "Cabin / Lodging Booking",
+            "Qloapps/QloApps (OSL-3.0)",
+            "ReservationKey 30u ($79/mo) or 100u ($192/mo)",
+            "$948/yr (30u) · $2,304/yr (100u)",
+            "Hosting, patching & RV pad mapping DIY"
+          ],
+          [
+            "Tour / Resource Scheduling",
+            "easyappointments / LibreBooking / seatsurfing (GPL-3.0)",
+            "Acuity Starter $16/mo ann. · Calendly Std $10/seat",
+            "$192/yr (Acuity) · $120/seat/yr (Calendly)",
+            "Commercial tiers include uptime & calendar sync"
+          ],
+          [
+            "Newsletters & Email",
+            "knadh/listmonk · useplunk/plunk (AGPL-3.0)",
+            "Brevo Starter $97/yr · Mailchimp Std $20/mo",
+            "$97/yr (Brevo) · $240/yr (Mailchimp)",
+            "Self-hosted still requires external SMTP relay"
+          ],
+          [
+            "Online Waivers & Signing",
+            "docusealco/docuseal (AGPL-3.0)",
+            "Docusign Personal $132/yr · PandaDoc Starter $19/seat ann.",
+            "$132/yr (Docusign) · $228/seat/yr (PandaDoc)",
+            "Verify e-signature legal validity locally"
+          ],
+          [
+            "Shared Support / Ticketing",
+            "zammad/zammad · freescout (AGPL-3.0)",
+            "Help Scout Std $25/user ann. · Zendesk Support $19/agent ann.",
+            "$300/user/yr (HS) · $228/agent/yr (ZD)",
+            "Highest savings at 4–8+ seasonal agents"
+          ],
+          [
+            "Park SOP Wiki & Docs",
+            "docmost/docmost (AGPL-3.0)",
+            "Notion Plus $10/seat/mo · Business $20/seat/mo",
+            "$120/seat/yr (Plus) · $240/seat/yr (Bus.)",
+            "Low-risk internal candidate for IT teams"
+          ],
+          [
+            "Invoicing & Billing Engine",
+            "SolidInvoice (MIT) · killbill (Apache-2.0)",
+            "Xero Early $27/mo · Authorize.net base $25/mo",
+            "$324/yr (Xero) · $300/yr base (excl. %)",
+            "Not PCI-DSS sign-off or full accounting ledger"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why are calcom/cal.diy (51,089★) and alfio-event/alf.io (1,640★) missing from CampWarbler's 14 visual open-source cards?",
+      "a": "Both repositories passed our SPDX license check (MIT and GPL-3.0) and active-maintenance check (last pushed 2026-12-25 and 2026-12-15). They were omitted from CampWarbler's visual catalog solely because automated local media capture lacked a paired logo and preview screenshot during the build run."
+    },
+    {
+      "q": "Does NOASSERTION mean twentyhq/twenty or chatwoot/chatwoot are illegal to use?",
+      "a": "No. NOASSERTION simply means GitHub's automated SPDX detector could not map the repository's license file to one single standard identifier—often because of mixed enterprise/open-core folders or custom license terms. You can still inspect their LICENSE files directly with a qualified attorney; we exclude them solely from automated clean-SPDX $0 tagging."
+    },
+    {
+      "q": "Why was crater-invoice-inc/crater excluded even though it uses AGPL-3.0?",
+      "a": "Because our audit requires active maintenance in addition to clean SPDX licensing. crater-invoice-inc/crater (8,366 stars) had no recorded push since 2024-08-10, making it stale relative to active MIT invoicing alternatives such as SolidInvoice/SolidInvoice (last pushed 2026-12-25)."
+    },
+    {
+      "q": "Can Qloapps/QloApps replace a dedicated RV park PMS like Firefly, CampLife, or ReservationKey?",
+      "a": "It depends on your site layout. Qloapps/QloApps (14,702 stars, OSL-3.0) focuses on hotel rooms, cabins, and standard lodging inventory. Parks with pull-through RV lengths, 30/50-amp hookup attributes, utility sub-metering, or interactive clickable site maps should test a sandbox carefully before replacing purpose-built campground software."
+    },
+    {
+      "q": "What is the practical difference between MIT/Apache-2.0 and AGPL-3.0/OSL-3.0?",
+      "a": "MIT and Apache-2.0 are permissive licenses that give wide latitude for modification and internal or commercial redistribution with minimal disclosure duties. AGPL-3.0 and OSL-3.0 are strong copyleft licenses that can require releasing your modified source code when users interact with a modified deployment over a network. Always have counsel review the exact LICENSE text for your use case."
+    },
+    {
+      "q": "Does a $0 open-source license mean zero monthly cost?",
+      "a": "No. The $0 figure covers only the upstream software license fee. You must still budget separately for cloud servers or VPS hardware, automated backups, monitoring, domain/TLS upkeep, outbound SMTP email relay fees, security patching, and developer or IT administrator labor."
+    },
+    {
+      "q": "Is any surviving open-source billing repo certified for PCI-DSS or local tax compliance?",
+      "a": "No. Neither killbill/killbill nor SolidInvoice/SolidInvoice constitutes PCI-DSS sign-off, accounting certification, tax filing advice, or local permitting approval. Route card handling through compliant tokenized gateways and confirm accounting and tax compliance with certified professionals."
+    },
+    {
+      "q": "Which open-source tools make the safest starting point for a park with part-time IT help?",
+      "a": "Internal, non-booking companion tools carry far lower revenue risk than replacing reservations. Popular starting points from the 14 surviving repos include docmost/docmost for staff SOP documentation, freescout-help-desk/freescout for a shared guest email inbox, and docusealco/docuseal for self-hosted waiver workflows—while keeping core reservations on a managed commercial platform until you have dedicated DevOps support."
+    }
+  ],
+  "sources": [
+    { "label": "CampWarbler Directory (DIR-89)", "url": "https://campwarbler.windseed.app" },
+    { "label": "knadh/listmonk (GitHub)", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm (GitHub)", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "docmost/docmost (GitHub)", "url": "https://github.com/docmost/docmost" },
+    { "label": "docusealco/docuseal (GitHub)", "url": "https://github.com/docusealco/docuseal" },
+    { "label": "Qloapps/QloApps (GitHub)", "url": "https://github.com/Qloapps/QloApps" },
+    { "label": "zammad/zammad (GitHub)", "url": "https://github.com/zammad/zammad" },
+    { "label": "killbill/killbill (GitHub)", "url": "https://github.com/killbill/killbill" },
+    { "label": "useplunk/plunk (GitHub)", "url": "https://github.com/useplunk/plunk" },
+    { "label": "freescout-help-desk/freescout (GitHub)", "url": "https://github.com/freescout-help-desk/freescout" },
+    { "label": "alextselegidis/easyappointments (GitHub)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "SolidInvoice/SolidInvoice (GitHub)", "url": "https://github.com/SolidInvoice/SolidInvoice" },
+    { "label": "LibreBooking/librebooking (GitHub)", "url": "https://github.com/LibreBooking/librebooking" },
+    { "label": "seatsurfing/seatsurfing (GitHub)", "url": "https://github.com/seatsurfing/seatsurfing" },
+    { "label": "classroombookings/classroombookings (GitHub)", "url": "https://github.com/classroombookings/classroombookings" },
+    { "label": "ReservationKey Pricing", "url": "https://www.reservationkey.com/pricing" },
+    { "label": "Acuity Scheduling Pricing", "url": "https://acuityscheduling.com/pricing" },
+    { "label": "Calendly Pricing", "url": "https://calendly.com/pricing" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Docusign Products & Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Help Scout Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Zendesk Pricing", "url": "https://www.zendesk.com/pricing/" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" }
+  ]
+}

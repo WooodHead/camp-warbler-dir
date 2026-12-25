@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "camp-warbler-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "camp-warbler-dir-dev",
+      "routes": [
+        {
+          "pattern": "campwarbler-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "1385662afc4a7dbfc1cf998e2d2ebcbf"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "camp-warbler-dir-db-dev",
+          "database_id": "86f288aa-b181-4ba6-a0ac-0af88387f1d1"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "camp-warbler-dir",
+      "routes": [
+        {
+          "pattern": "campwarbler.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "37 23 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "1385662afc4a7dbfc1cf998e2d2ebcbf"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "camp-warbler-dir-db",
+          "database_id": "de5c2374-4461-46ee-9307-8969eddf698d"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

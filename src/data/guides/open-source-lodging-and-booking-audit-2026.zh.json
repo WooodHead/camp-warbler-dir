@@ -1,0 +1,366 @@
+{
+  "slug": "open-source-lodging-and-booking-audit-2026",
+  "title": "开源住宿与预订软件仓库核查报告（2026）",
+  "subtitle": "围绕 CampWarbler 候选的 25 个 GitHub 仓库（合计 343,762 星）开展 SPDX 许可证与活跃维护核查：完整列出 14 个入选项目、2 个缺图跳过项目与 9 个剔除项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本页面仅为软件公开定价与开源仓库核查的信息参考，不构成土地用途、分区规划或营地许可方面的法律意见，也不构成电力、化粪池或供水等公用设施规范认证、消防安全认证或 PCI-DSS 合规签核。开源 SPDX 标签反映截至 2026-12-25 的自动元数据检查结果，不构成法律建议；在修改、整合或对外提供自托管服务前，请委托律师直接查阅仓库 LICENSE 原文。",
+  "sections": [
+    {
+      "heading": "为什么选开源软件要先查许可证与维护日期，再看星标数量",
+      "paragraphs": [
+        "营地经营者、多园区 IT 负责人以及中小旅宿开发者，经常会问能否用免费的 GitHub 开源项目替代按月收费的商业预订或运营软件。然而，GitHub 星标数只反映开发者关注度，并不能证明某个仓库采用清晰的标准开源协议、仍保持活跃更新，或者适合直接投入商业使用。",
+        "为了整理 CampWarbler（DIR-89）的开源收录部分，我们在 2026-12-25 对 25 个候选仓库（合计 343,762 颗星）执行了三项明确核查：第一，检查项目是否处于未归档且活跃维护状态（剔除自 2024 年后无提交更新的仓库）；第二，检查仓库能否被识别为清晰的标准 SPDX 许可证（不把标记为 NOASSERTION 或自定义混合协议的仓库归入 $0 开源名单）；第三，检查目录自动化流程是否成功采集到成对的本地标志图与界面预览图。",
+        "结果显示，超过半数的候选星标未能进入最终展示目录。这并不代表相关软件完全不能使用，而是因为公开比价目录必须把许可清晰、维护活跃、材料齐全的项目，与协议模糊或长期停更的项目严格分开。最终共有 14 个活跃且 SPDX 清晰的项目（合计 135,697 星）正式入选，2 个 SPDX 清晰的项目（合计 52,729 星）仅因缺少成对本地图片而未进入视觉目录，另有 9 个项目（合计 155,336 星）因协议不明或长期停更被剔除。"
+      ],
+      "bullets": [
+        "14 个正式入选的清晰 SPDX 活跃仓库：合计 135,697 颗 GitHub 星标，全部未归档，软件许可按 $0 计。",
+        "2 个因缺图未入视觉目录的清晰 SPDX 仓库：合计 52,729 颗星（calcom/cal.diy 51,089 星 MIT；alfio-event/alf.io 1,640 星 GPL-3.0）。",
+        "9 个剔除仓库：合计 155,336 颗星（其中 8 个为 NOASSERTION/自定义协议，合计 146,970 星；1 个为停更 AGPL-3.0 项目，计 8,366 星）。"
+      ]
+    },
+    {
+      "heading": "核查总览：25 个候选仓库（343,762 星）分流统计",
+      "paragraphs": [
+        "单看星标总量，很容易理解为什么只按星标排名会误导采购决策。剔除名单中排名最高的两个仓库——twentyhq/twenty（62,707 星）与 chatwoot/chatwoot（41,921 星）——合计占 104,628 颗星，接近全部 25 个候选仓库总星标的三分之一，但两者在 GitHub 上均返回 NOASSERTION，说明存在混合商业条款或自定义附加条件，必须由法务人员逐条人工核阅。",
+        "即使在通过 SPDX 许可证与活跃度双项检查的 16 个仓库（合计 188,426 星）中，仍有 2 个项目因自动截图步骤未生成成对标志图与预览图而未列入视觉目录。这样做是为了保证 CampWarbler 的 149 条目录条目严格保持 1:1 的本地图文一致，同时在本指南中完整公开全部 25 个仓库的核查明细。"
+      ],
+      "table": {
+        "headers": [
+          "核查结果分类",
+          "仓库数量",
+          "占 25 个仓库比例",
+          "合计 GitHub 星标",
+          "占总星标比例",
+          "目录处理状态"
+        ],
+        "rows": [
+          [
+            "正式入选（清晰 SPDX 且活跃）",
+            "14",
+            "56.0%",
+            "135,697",
+            "39.5%",
+            "已收录进 CampWarbler（许可 $0）"
+          ],
+          [
+            "缺图跳过（清晰 SPDX 且活跃）",
+            "2",
+            "8.0%",
+            "52,729",
+            "15.3%",
+            "仅因缺少成对本地图片未入目录"
+          ],
+          [
+            "剔除：NOASSERTION / 自定义协议",
+            "8",
+            "32.0%",
+            "146,970",
+            "42.8%",
+            "未纳入 $0 清晰 SPDX 目录"
+          ],
+          [
+            "剔除：长期停更（2024 年后无提交）",
+            "1",
+            "4.0%",
+            "8,366",
+            "2.4%",
+            "因维护陈旧剔除"
+          ],
+          [
+            "核查总计",
+            "25",
+            "100.0%",
+            "343,762",
+            "100.0%",
+            "2026-12-25 完整记录"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "全部 14 个入选清晰 SPDX 活跃仓库（合计 135,697 星）",
+      "paragraphs": [
+        "下表完整列出了全部 14 个通过核查的项目。它们均具备标准 SPDX 许可证标识、未归档、近期持续有代码推送（最近提交时间集中在 2026-11-27 至 2026-12-25），并在 CampWarbler 目录内具备对应的本地标志图与预览图。14 个仓库合计正好 135,697 颗星，软件许可按 $0 建模；但请注意，云服务器租金、异地备份、域名证书、数据库维护、邮件中继费以及开发运维人力均不包含在 $0 许可之内。",
+        "功能分布也值得留意。在这 14 个仓库中，直接涉及住宿或场地/时段预订的只有 5 个：Qloapps/QloApps、alextselegidis/easyappointments、LibreBooking/librebooking、seatsurfing/seatsurfing 与 classroombookings/classroombookings，合计 20,693 星（占 15.2%）。其余 9 个仓库全部用于营地配套运营——包括群发邮件、客户关系、操作手册、在线免责协议、客服工单、周期计费、交易邮件和开票——合计 115,004 星（占 84.8%）。这 14 款工具中并没有专门针对房车车长、30/50 安培接电规格和交互式营位图的成品房车营地系统；若打算采用 Qloapps/QloApps 或 LibreBooking/librebooking，务必先在测试环境确认其资源模型能否贴合实际营位规则。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "星标数",
+          "SPDX 许可证",
+          "最近提交日期",
+          "适用运营场景",
+          "功能分组"
+        ],
+        "rows": [
+          ["knadh/listmonk", "24,845", "AGPL-3.0", "2026-12-25", "住客邮件订阅与群发", "配套运营"],
+          ["krayin/laravel-crm", "24,424", "MIT", "2026-12-21", "团队与长住客户跟进", "配套运营"],
+          ["docmost/docmost", "22,740", "AGPL-3.0", "2026-12-24", "园区操作手册与制度文档", "配套运营"],
+          ["docusealco/docuseal", "19,409", "AGPL-3.0", "2026-12-21", "在线免责声明与协议签署", "配套运营"],
+          ["Qloapps/QloApps", "14,702", "OSL-3.0", "2026-12-15", "木屋与旅宿预订系统", "住宿/预订"],
+          ["zammad/zammad", "6,230", "AGPL-3.0", "2026-12-23", "多渠道住客客服工单", "配套运营"],
+          ["killbill/killbill", "5,917", "Apache-2.0", "2026-12-24", "周期计费与账单核心", "配套运营"],
+          ["useplunk/plunk", "5,689", "AGPL-3.0", "2026-12-25", "订单与通知类交易邮件", "配套运营"],
+          ["freescout-help-desk/freescout", "4,744", "AGPL-3.0", "2026-12-25", "轻量级共享客服邮箱", "配套运营"],
+          ["alextselegidis/easyappointments", "4,567", "GPL-3.0", "2026-12-21", "导览活动与电话预约", "住宿/预订"],
+          ["SolidInvoice/SolidInvoice", "1,006", "MIT", "2026-12-25", "基础报价单与开票工具", "配套运营"],
+          ["LibreBooking/librebooking", "873", "GPL-3.0", "2026-12-25", "凉亭、器材与公共资源预订", "住宿/预订"],
+          ["seatsurfing/seatsurfing", "324", "GPL-3.0", "2026-12-25", "工位与简易营位时段预订", "住宿/预订"],
+          ["classroombookings/classroombookings", "227", "AGPL-3.0", "2026-11-27", "活动厅与会议室排期", "住宿/预订"],
+          ["合计（14 个活跃仓库）", "135,697", "5 类 SPDX", "2026-11 至 12", "$0 许可（不含运维成本）", "5 核心 · 9 配套"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可证分布：强著佐权协议占入选总星标近八成",
+      "paragraphs": [
+        "14 个入选仓库并非以宽松的 MIT 或 Apache-2.0 为主。网络传染性强的 AGPL-3.0 占据了半数项目（7 个）以及 61.8% 的星标（83,884 / 135,697）。再加上 OSL-3.0（Qloapps/QloApps，14,702 星，占 10.8%）和 GPL-3.0（3 个仓库，5,764 星，占 4.2%），强著佐权类协议共覆盖 11 个仓库、104,350 星，占比达到 76.9%。",
+        "这对露营地经营者意味着什么？如果只是原样部署 AGPL-3.0 或 GPL-3.0 软件供自家园区团队使用，通常风险较低；但一旦委托外包团队二次开发并面向住客网页开放修改后的版本，或打算把改造后的系统转售给其他营地，AGPL-3.0 和 OSL-3.0 可能会要求公开修改后的源代码。相比之下，宽松协议 MIT 与 Apache-2.0 共 3 个仓库（31,347 星，占 23.1%），对二次开发与内部集成限制更少。无论采用哪一种，正式修改或商用前都应请专业律师审阅协议全文。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "协议类型",
+          "仓库数量",
+          "合计星标",
+          "占 135,697 星比例",
+          "涵盖仓库"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "网络强著佐权",
+            "7",
+            "83,884",
+            "61.8%",
+            "listmonk、docmost、docuseal、zammad、plunk、freescout、classroombookings"
+          ],
+          [
+            "MIT",
+            "宽松协议",
+            "2",
+            "25,430",
+            "18.7%",
+            "krayin/laravel-crm、SolidInvoice"
+          ],
+          [
+            "OSL-3.0",
+            "强著佐权",
+            "1",
+            "14,702",
+            "10.8%",
+            "Qloapps/QloApps"
+          ],
+          [
+            "Apache-2.0",
+            "宽松协议",
+            "1",
+            "5,917",
+            "4.4%",
+            "killbill/killbill"
+          ],
+          [
+            "GPL-3.0",
+            "强著佐权",
+            "3",
+            "5,764",
+            "4.2%",
+            "easyappointments、LibreBooking、seatsurfing"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2 个仅因缺图跳过视觉目录的清晰 SPDX 仓库（52,729 星）",
+      "paragraphs": [
+        "CampWarbler 对目录展示的 149 个条目执行严格的 1:1 图片要求：每个收录卡片都必须同时具备核验过的本地标志图与本地预览图。在 2026-12-25 的核查批次中，有 2 个完全通过 SPDX 许可证检查与活跃度检查的开源项目，仅因为自动采集流程未能配齐标志图与预览图，而未出现在可视化卡片目录中。",
+        "为了避免读者误以为它们存在合规或停更问题，下表单独完整记录这两个仓库。其中 calcom/cal.diy 拥有 51,089 颗星，采用宽松的 MIT 协议，并于 2026-12-25 仍有提交，其星标数高于已入库的任意单个项目；同时 CampWarbler 已在商业预约板块收录了 Cal.com 云端定价（个人免费、Teams 每人每月 $12、Organizations 每人每月 $28）。另一款 alfio-event/alf.io（1,640 星，GPL-3.0）则适合营地音乐节、亲子工作坊和日间活动票务。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "星标数",
+          "SPDX 许可证",
+          "最近提交日期",
+          "未进入视觉目录的唯一原因",
+          "推荐营地适用场景"
+        ],
+        "rows": [
+          [
+            "calcom/cal.diy",
+            "51,089",
+            "MIT",
+            "2026-12-25",
+            "自动本地采集缺少成对的标志图与预览图",
+            "自托管导览活动、咨询电话与时段预约"
+          ],
+          [
+            "alfio-event/alf.io",
+            "1,640",
+            "GPL-3.0",
+            "2026-12-15",
+            "自动本地采集缺少成对的标志图与预览图",
+            "营地节庆活动、手工课与日票售卖"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "全部 9 个因协议或停更被剔除的仓库（155,336 星）",
+      "paragraphs": [
+        "另有 9 个候选仓库（合计 155,336 星）被明确排除在 CampWarbler 的 $0 清晰 SPDX 目录之外。其中 8 个仓库（146,970 星）在 GitHub 的 SPDX 许可检查中返回 NOASSERTION——常见原因包括同时包含开源主体与专有商业目录、附加了非标准限制条款，或使用了自动工具无法识别为标准开源协议的自定义文本。",
+        "另外 1 个仓库 crater-invoice-inc/crater（8,366 星）虽然持有清晰的 AGPL-3.0 协议，但由于最近一次代码提交停留在 2024-08-10，未达到活跃维护要求而被剔除。开票软件往往涉及客户账单与敏感财务数据，长期无人维护意味着存在难以修复的安全漏洞风险，相比之下最近更新于 2026-12-25 的 MIT 协议工具 SolidInvoice/SolidInvoice 更稳妥。",
+        "还需留意 openwisp/openwisp-controller（851 星）：它是 25 个候选中唯一涉及室外 Wi-Fi 控制器的项目，但因 NOASSERTION 协议未被列入清晰 SPDX 名单；需要现成商用方案的营地可直接参考 IronWifi（每 AP $13，最低 $65/月）或 Spotipo（每园区 $59/$79 月费）。同样地，剔除 HiEventsDev/Hi.Events 与 pretix/pretix 并不禁止营地在法务审核后自行使用，只是表明目录不会将 NOASSERTION 仓库直接标为已核验的清晰 SPDX 免费软件。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "星标数",
+          "检测许可证",
+          "最近提交日期",
+          "剔除原因",
+          "可替代的清晰 SPDX 或商用参考"
+        ],
+        "rows": [
+          ["twentyhq/twenty", "62,707", "NOASSERTION", "2026-12-25", "缺少标准 SPDX（NOASSERTION/自定义协议）", "krayin/laravel-crm（MIT）"],
+          ["chatwoot/chatwoot", "41,921", "NOASSERTION", "2026-12-25", "缺少标准 SPDX（NOASSERTION/自定义协议）", "zammad/zammad 或 freescout（AGPL-3.0）"],
+          ["formbricks/formbricks", "13,444", "NOASSERTION", "2026-12-25", "缺少标准 SPDX（NOASSERTION/自定义协议）", "docusealco/docuseal（表单与协议）"],
+          ["invoiceninja/invoiceninja", "10,789", "NOASSERTION", "2026-12-25", "缺少标准 SPDX（NOASSERTION/自定义协议）", "SolidInvoice/SolidInvoice（MIT）"],
+          ["akaunting/akaunting", "10,411", "NOASSERTION", "2026-12-18", "缺少标准 SPDX（NOASSERTION/自定义协议）", "SolidInvoice/SolidInvoice（MIT）"],
+          ["crater-invoice-inc/crater", "8,366", "AGPL-3.0", "2024-08-10", "长期停更（自 2024 年后无提交）", "SolidInvoice/SolidInvoice（MIT）"],
+          ["HiEventsDev/Hi.Events", "4,245", "NOASSERTION", "2026-12-22", "缺少标准 SPDX（NOASSERTION/自定义协议）", "alfio-event/alf.io（缺图跳过 GPL-3.0）"],
+          ["pretix/pretix", "2,602", "NOASSERTION", "2026-12-23", "缺少标准 SPDX（NOASSERTION/自定义协议）", "alfio-event/alf.io（缺图跳过 GPL-3.0）"],
+          ["openwisp/openwisp-controller", "851", "NOASSERTION", "2026-12-23", "缺少标准 SPDX（NOASSERTION/自定义协议）", "商用参考：IronWifi / Spotipo"],
+          ["剔除总计（9 个独立仓库）", "155,336", "8 个 NOASSERTION · 1 个 AGPL", "2024 至 2026", "未纳入 $0 清晰 SPDX 目录", "需经法务人工核阅"]
+        ]
+      }
+    },
+    {
+      "heading": "自托管 $0 许可 vs 商业 SaaS 年度公开订阅费对比",
+      "paragraphs": [
+        "自托管开源软件在真实营业环境下绝非完全零成本。软件许可本身虽然是 $0，但营地仍需承担服务器租用、SSL 证书、异地自动备份、邮件中继发送费、安全补丁升级以及周五夜间系统故障时的值班维护人力。由于各地云主机报价差异较大，下表不编造虚构的服务器美元数字，仅将 $0 许可标签与已核验的 2026 年商业 SaaS 官方公开价目并列对比，方便评估每年可替代的纯订阅费上限。",
+        "对于没有专职运维团队的 25 至 75 营位独立营地，最稳妥的做法是优先考虑用开源工具替代低风险的辅助工具（如内部操作手册或共享客服邮箱），而不是轻易自托管核心预订系统。省下 Notion 每人每月 $10 的成本风险极低，但如果在节假日高峰期因为自建预订系统宕机而丢单，损失远高于商业月费。"
+      ],
+      "table": {
+        "headers": [
+          "业务环节",
+          "入选清晰 SPDX 工具（$0 许可）",
+          "商业 SaaS 参考（已核验 2026 美元价）",
+          "商业软件 12 个月公开价",
+          "运维取舍说明"
+        ],
+        "rows": [
+          [
+            "木屋与住宿预订",
+            "Qloapps/QloApps（OSL-3.0）",
+            "ReservationKey 30u（$79/月）或 100u（$192/月）",
+            "$948/年（30u）· $2,304/年（100u）",
+            "需自行维护服务器与房车营位规则适配"
+          ],
+          [
+            "导览与资源排期",
+            "easyappointments / LibreBooking / seatsurfing（GPL-3.0）",
+            "Acuity Starter 年付 $16/月 · Calendly Std $10/席",
+            "$192/年（Acuity）· $120/席/年（Calendly）",
+            "商业版自带稳定性与日历同步"
+          ],
+          [
+            "邮件群发与通知",
+            "knadh/listmonk · useplunk/plunk（AGPL-3.0）",
+            "Brevo Starter 年付 $97 · Mailchimp Std $20/月",
+            "$97/年（Brevo）· $240/年（Mailchimp）",
+            "自托管仍需另付外部 SMTP 发信服务费"
+          ],
+          [
+            "电子免责协议签署",
+            "docusealco/docuseal（AGPL-3.0）",
+            "Docusign Personal $132/年 · PandaDoc Starter $19/席年付",
+            "$132/年（Docusign）· $228/席/年（PandaDoc）",
+            "需自行确认当地电子签署法律效力"
+          ],
+          [
+            "客服共享邮箱与工单",
+            "zammad/zammad · freescout（AGPL-3.0）",
+            "Help Scout Std 年付 $25/人 · Zendesk Support $19/席",
+            "$300/人/年（HS）· $228/席/年（ZD）",
+            "旺季客服达到 4–8 人以上时节省最明显"
+          ],
+          [
+            "内部操作手册与文档",
+            "docmost/docmost（AGPL-3.0）",
+            "Notion Plus $10/席/月 · Business $20/席/月",
+            "$120/席/年（Plus）· $240/席/年（Bus.）",
+            "风险最低，适合有兼职技术支持的园区"
+          ],
+          [
+            "开票与周期计费核心",
+            "SolidInvoice（MIT）· killbill（Apache-2.0）",
+            "Xero Early $27/月 · Authorize.net 月费 $25",
+            "$324/年（Xero）· $300/年网关（不含比例费）",
+            "不构成 PCI-DSS 签核或完整财务总账"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么 calcom/cal.diy（51,089 星）和 alfio-event/alf.io（1,640 星）不在 CampWarbler 的 14 张开源卡片里？",
+      "a": "这两个仓库均已通过 SPDX 许可证检查（MIT 与 GPL-3.0）和活跃维护检查（最近提交分别为 2026-12-25 与 2026-12-15）。它们未进入可视化目录的唯一原因是自动本地采集环节缺少成对的标志图与预览图。"
+    },
+    {
+      "q": "标记为 NOASSERTION 是不是意味着 twentyhq/twenty 或 chatwoot/chatwoot 不能合法使用？",
+      "a": "不是。NOASSERTION 仅说明 GitHub 的自动识别工具无法把仓库协议映射为单一标准 SPDX 标签，常见于同时包含开源与专有商业目录的仓库或自定义协议项目。请律师核阅原仓库 LICENSE 文件后仍可按条款评估使用；本目录只是不把它们归入已核验的 $0 清晰 SPDX 名单。"
+    },
+    {
+      "q": "为什么持有 AGPL-3.0 协议的 crater-invoice-inc/crater 仍被剔除？",
+      "a": "因为我们的核查标准同时要求许可清晰与活跃维护。crater-invoice-inc/crater（8,366 星）自 2024-08-10 后再无代码提交，相比持续更新至 2026-12-25 的 MIT 协议项目 SolidInvoice/SolidInvoice，存在更高的停更与安全维护风险。"
+    },
+    {
+      "q": "Qloapps/QloApps 能否直接替代 Firefly、CampLife 或 ReservationKey 等房车营地系统？",
+      "a": "取决于园区结构。Qloapps/QloApps（14,702 星，OSL-3.0）主要面向酒店客房与木屋住宿。对于拥有房车车长限制、30/50 安培水电规格、分表计费和可点击营位地图的房车公园，务必先在测试环境充分验证后再做决定。"
+    },
+    {
+      "q": "MIT / Apache-2.0 与 AGPL-3.0 / OSL-3.0 在实际使用上有什么区别？",
+      "a": "MIT 和 Apache-2.0 属于宽松协议，允许较大自由度的修改、内部使用和商用分发，源码公开义务较少。AGPL-3.0 和 OSL-3.0 属于强著佐权协议，若用户通过网络访问经修改的服务版本，可能触发公开修改后源代码的义务。涉及定制开发前请务必咨询法律顾问。"
+    },
+    {
+      "q": "软件许可为 $0 是不是意味着自建系统完全不花钱？",
+      "a": "不是。$0 仅指上游开源软件不收许可费。营地仍需另行支付云服务器、备份存储、监控告警、域名证书、外部 SMTP 邮件发送费、安全补丁更新以及技术人员维护工时。"
+    },
+    {
+      "q": "入选的开源计费或开票仓库是否自带 PCI-DSS 认证或税务合规保障？",
+      "a": "没有。无论是 killbill/killbill 还是 SolidInvoice/SolidInvoice，均不构成 PCI-DSS 安全签核、税务申报建议、会计审计认证或营地许可法律意见。银行卡扣款应通过合规支付网关处理，账税合规请交由持牌会计师核定。"
+    },
+    {
+      "q": "只有兼职技术人员的露营地，最适合先从哪几款开源工具开始试用？",
+      "a": "建议先从不影响订单收款的辅助工具入手，例如用 docmost/docmost 存放员工操作手册、用 freescout-help-desk/freescout 搭建共享客服邮箱，或用 docusealco/docuseal 试用自托管免责协议；在具备专职运维能力之前，核心预订建议保留在商业云端平台。"
+    }
+  ],
+  "sources": [
+    { "label": "CampWarbler 营地软件目录（DIR-89）", "url": "https://campwarbler.windseed.app/zh" },
+    { "label": "knadh/listmonk（GitHub）", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm（GitHub）", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "docmost/docmost（GitHub）", "url": "https://github.com/docmost/docmost" },
+    { "label": "docusealco/docuseal（GitHub）", "url": "https://github.com/docusealco/docuseal" },
+    { "label": "Qloapps/QloApps（GitHub）", "url": "https://github.com/Qloapps/QloApps" },
+    { "label": "zammad/zammad（GitHub）", "url": "https://github.com/zammad/zammad" },
+    { "label": "killbill/killbill（GitHub）", "url": "https://github.com/killbill/killbill" },
+    { "label": "useplunk/plunk（GitHub）", "url": "https://github.com/useplunk/plunk" },
+    { "label": "freescout-help-desk/freescout（GitHub）", "url": "https://github.com/freescout-help-desk/freescout" },
+    { "label": "alextselegidis/easyappointments（GitHub）", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "SolidInvoice/SolidInvoice（GitHub）", "url": "https://github.com/SolidInvoice/SolidInvoice" },
+    { "label": "LibreBooking/librebooking（GitHub）", "url": "https://github.com/LibreBooking/librebooking" },
+    { "label": "seatsurfing/seatsurfing（GitHub）", "url": "https://github.com/seatsurfing/seatsurfing" },
+    { "label": "classroombookings/classroombookings（GitHub）", "url": "https://github.com/classroombookings/classroombookings" },
+    { "label": "ReservationKey 官方定价", "url": "https://www.reservationkey.com/pricing" },
+    { "label": "Acuity Scheduling 官方定价", "url": "https://acuityscheduling.com/pricing" },
+    { "label": "Calendly 官方定价", "url": "https://calendly.com/pricing" },
+    { "label": "Brevo 官方定价", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Docusign 产品与定价", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Help Scout 官方定价", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Zendesk 官方定价", "url": "https://www.zendesk.com/pricing/" },
+    { "label": "Notion 官方定价", "url": "https://www.notion.so/pricing" },
+    { "label": "Xero 美国定价方案", "url": "https://www.xero.com/us/pricing-plans/" }
+  ]
+}
