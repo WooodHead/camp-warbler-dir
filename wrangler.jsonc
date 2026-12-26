@@ -47,6 +47,10 @@
         {
           "pattern": "campwarbler.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "campwarbler-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
